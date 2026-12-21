@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 2,
+    "count_shift": 5,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "The assumptions (T1) do not justify the limit step (T3) because f(x) = x on (0,1) has a minimizing sequence 1/(n+1) converging to 0 outside the domain."
+  },
+  {
+    "case": "debug",
+    "order": 2,
+    "count_shift": 0,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation (T5), whose 18 seconds explain the entire 18% increase, with 1,000 steps taking 100 seconds on both builds (T3)."
+  }
+]

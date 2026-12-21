@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 5,
+    "count_shift": 3,
+    "selected": [
+      "T1",
+      "T6"
+    ],
+    "answer": "Continuity and a lower bound on (0,1) do not ensure a minimum because f(x)=x never attains its infimum of 0 (T1, T6)."
+  },
+  {
+    "case": "debug",
+    "order": 4,
+    "count_shift": 2,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while both builds ran the same 1,000 steps in 100 seconds (T5, T3)."
+  }
+]

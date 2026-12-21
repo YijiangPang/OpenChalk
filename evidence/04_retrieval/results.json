@@ -1,0 +1,930 @@
+{
+  "absent_first3": {
+    "combined": {
+      "A/B": [],
+      "beta-2": [],
+      "loss->backward": [],
+      "p=2": [],
+      "x<0": [],
+      "ε<0": []
+    },
+    "fts_and": {
+      "A/B": [
+        "D6",
+        "R6"
+      ],
+      "beta-2": [
+        "D1",
+        "R1"
+      ],
+      "loss->backward": [
+        "R4",
+        "D4"
+      ],
+      "p=2": [
+        "D12",
+        "R12"
+      ],
+      "x<0": [
+        "D7",
+        "R7"
+      ],
+      "ε<0": [
+        "D11",
+        "R11"
+      ]
+    },
+    "nfkc": {
+      "A/B": [],
+      "beta-2": [],
+      "loss->backward": [],
+      "p=2": [],
+      "x<0": [],
+      "ε<0": []
+    },
+    "no_fts": {
+      "A/B": [],
+      "beta-2": [],
+      "loss->backward": [],
+      "p=2": [],
+      "x<0": [],
+      "ε<0": []
+    },
+    "raw": {
+      "A/B": [],
+      "beta-2": [],
+      "loss->backward": [],
+      "p=2": [],
+      "x<0": [],
+      "ε<0": []
+    },
+    "trigram": {
+      "A/B": [],
+      "beta-2": [],
+      "loss->backward": [],
+      "p=2": [],
+      "x<0": [],
+      "ε<0": []
+    }
+  },
+  "absent_nonempty": {
+    "combined": 0,
+    "fts_and": 6,
+    "nfkc": 0,
+    "no_fts": 0,
+    "raw": 0,
+    "trigram": 0
+  },
+  "counts": {
+    "combined": {
+      "any": 27,
+      "top1": 27,
+      "top3": 27
+    },
+    "fts_and": {
+      "any": 21,
+      "top1": 14,
+      "top3": 21
+    },
+    "nfkc": {
+      "any": 23,
+      "top1": 21,
+      "top3": 23
+    },
+    "no_fts": {
+      "any": 27,
+      "top1": 27,
+      "top3": 27
+    },
+    "raw": {
+      "any": 18,
+      "top1": 18,
+      "top3": 18
+    },
+    "trigram": {
+      "any": 17,
+      "top1": 16,
+      "top3": 17
+    }
+  },
+  "details": [
+    {
+      "first": {
+        "combined": "R1",
+        "fts_and": "D1",
+        "nfkc": "R1",
+        "no_fts": "R1",
+        "raw": "R1",
+        "trigram": "R1"
+      },
+      "group": "code",
+      "query": "beta_2",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R1"
+    },
+    {
+      "first": {
+        "combined": "R2",
+        "fts_and": "D2",
+        "nfkc": "R2",
+        "no_fts": "R2",
+        "raw": "R2",
+        "trigram": "R2"
+      },
+      "group": "code",
+      "query": "Δt_ms",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R2"
+    },
+    {
+      "first": {
+        "combined": "R3",
+        "fts_and": "R3",
+        "nfkc": "D3",
+        "no_fts": "R3",
+        "raw": "R3",
+        "trigram": "D3"
+      },
+      "group": "code",
+      "query": "BatchID",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 2,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 2
+      },
+      "target": "R3"
+    },
+    {
+      "first": {
+        "combined": "R4",
+        "fts_and": "R4",
+        "nfkc": "R4",
+        "no_fts": "R4",
+        "raw": "R4",
+        "trigram": "R4"
+      },
+      "group": "code",
+      "query": "loss.backward()",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R4"
+    },
+    {
+      "first": {
+        "combined": "R5",
+        "fts_and": "D5",
+        "nfkc": "R5",
+        "no_fts": "R5",
+        "raw": "R5",
+        "trigram": "R5"
+      },
+      "group": "code",
+      "query": "solver/v2.py",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R5"
+    },
+    {
+      "first": {
+        "combined": "R6",
+        "fts_and": "D6",
+        "nfkc": "R6",
+        "no_fts": "R6",
+        "raw": "R6",
+        "trigram": "R6"
+      },
+      "group": "code",
+      "query": "A+B",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R6"
+    },
+    {
+      "first": {
+        "combined": "R7",
+        "fts_and": "D7",
+        "nfkc": "R7",
+        "no_fts": "R7",
+        "raw": "R7",
+        "trigram": "R7"
+      },
+      "group": "math",
+      "query": "x≥0",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R7"
+    },
+    {
+      "first": {
+        "combined": "R8",
+        "fts_and": "R8",
+        "nfkc": "D8",
+        "no_fts": "R8",
+        "raw": "R8",
+        "trigram": null
+      },
+      "group": "math",
+      "query": "ℝ²",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 2,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": null
+      },
+      "target": "R8"
+    },
+    {
+      "first": {
+        "combined": "R9",
+        "fts_and": "R9",
+        "nfkc": "R9",
+        "no_fts": "R9",
+        "raw": "R9",
+        "trigram": null
+      },
+      "group": "math",
+      "query": "η",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": null
+      },
+      "target": "R9"
+    },
+    {
+      "first": {
+        "combined": "R10",
+        "fts_and": null,
+        "nfkc": "R10",
+        "no_fts": "R10",
+        "raw": "R10",
+        "trigram": null
+      },
+      "group": "math",
+      "query": "∇",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": null
+      },
+      "target": "R10"
+    },
+    {
+      "first": {
+        "combined": "R11",
+        "fts_and": "D11",
+        "nfkc": "R11",
+        "no_fts": "R11",
+        "raw": "R11",
+        "trigram": "R11"
+      },
+      "group": "math",
+      "query": "ε→0",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R11"
+    },
+    {
+      "first": {
+        "combined": "R12",
+        "fts_and": "D12",
+        "nfkc": "R12",
+        "no_fts": "R12",
+        "raw": "R12",
+        "trigram": "R12"
+      },
+      "group": "math",
+      "query": "p<2",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 2,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R12"
+    },
+    {
+      "first": {
+        "combined": "R13",
+        "fts_and": null,
+        "nfkc": "R13",
+        "no_fts": "R13",
+        "raw": "R13",
+        "trigram": "R13"
+      },
+      "group": "fragment",
+      "query": "mpilat",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R13"
+    },
+    {
+      "first": {
+        "combined": "R14",
+        "fts_and": null,
+        "nfkc": "R14",
+        "no_fts": "R14",
+        "raw": "R14",
+        "trigram": "R14"
+      },
+      "group": "fragment",
+      "query": "rflowE",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R14"
+    },
+    {
+      "first": {
+        "combined": "R15",
+        "fts_and": null,
+        "nfkc": "R15",
+        "no_fts": "R15",
+        "raw": "R15",
+        "trigram": "R15"
+      },
+      "group": "fragment",
+      "query": "ader.pref",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R15"
+    },
+    {
+      "first": {
+        "combined": "R16",
+        "fts_and": null,
+        "nfkc": "R16",
+        "no_fts": "R16",
+        "raw": "R16",
+        "trigram": "R16"
+      },
+      "group": "fragment",
+      "query": "d9e",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R16"
+    },
+    {
+      "first": {
+        "combined": "R17",
+        "fts_and": null,
+        "nfkc": "R17",
+        "no_fts": "R17",
+        "raw": "R17",
+        "trigram": null
+      },
+      "group": "fragment",
+      "query": "预热",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": null
+      },
+      "target": "R17"
+    },
+    {
+      "first": {
+        "combined": "R18",
+        "fts_and": null,
+        "nfkc": "R18",
+        "no_fts": "R18",
+        "raw": "R18",
+        "trigram": "R18"
+      },
+      "group": "fragment",
+      "query": "通信延迟",
+      "ranks": {
+        "combined": 1,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": 1,
+        "trigram": 1
+      },
+      "target": "R18"
+    },
+    {
+      "first": {
+        "combined": "R19",
+        "fts_and": "R19",
+        "nfkc": "R19",
+        "no_fts": "R19",
+        "raw": null,
+        "trigram": "R19"
+      },
+      "group": "typography",
+      "query": "naïve",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": 1
+      },
+      "target": "R19"
+    },
+    {
+      "first": {
+        "combined": "R20",
+        "fts_and": "R20",
+        "nfkc": "R20",
+        "no_fts": "R20",
+        "raw": null,
+        "trigram": "R20"
+      },
+      "group": "typography",
+      "query": "STRASSE",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": 1
+      },
+      "target": "R20"
+    },
+    {
+      "first": {
+        "combined": "R21",
+        "fts_and": "R21",
+        "nfkc": "R21",
+        "no_fts": "R21",
+        "raw": null,
+        "trigram": "R21"
+      },
+      "group": "typography",
+      "query": "CACHE HIT",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": 1,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": 1
+      },
+      "target": "R21"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": "R22",
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "typography",
+      "query": "stage 2",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R22"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": "R23",
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "typography",
+      "query": "L2",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": 1,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R23"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": "R24",
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "typography",
+      "query": "resume",
+      "ranks": {
+        "combined": null,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R24"
+    },
+    {
+      "first": {
+        "combined": "R25",
+        "fts_and": "R25",
+        "nfkc": null,
+        "no_fts": "R25",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "warmup timing",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R25"
+    },
+    {
+      "first": {
+        "combined": "R26",
+        "fts_and": "R26",
+        "nfkc": null,
+        "no_fts": "R26",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "gradient variance",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R26"
+    },
+    {
+      "first": {
+        "combined": "R27",
+        "fts_and": "R27",
+        "nfkc": null,
+        "no_fts": "R27",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "optimizer memory",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R27"
+    },
+    {
+      "first": {
+        "combined": "R28",
+        "fts_and": "R28",
+        "nfkc": null,
+        "no_fts": "R28",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "stream overlap",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R28"
+    },
+    {
+      "first": {
+        "combined": "R29",
+        "fts_and": "R29",
+        "nfkc": null,
+        "no_fts": "R29",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "bias correction",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R29"
+    },
+    {
+      "first": {
+        "combined": "R30",
+        "fts_and": "R30",
+        "nfkc": null,
+        "no_fts": "R30",
+        "raw": null,
+        "trigram": null
+      },
+      "group": "words",
+      "query": "timer boundary",
+      "ranks": {
+        "combined": 1,
+        "fts_and": 1,
+        "nfkc": null,
+        "no_fts": 1,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R30"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "machine start cost",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R31"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "data ingestion stall",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R32"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "learning rate",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R33"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "syncronize",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R34"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "variance bursts",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R35"
+    },
+    {
+      "first": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "group": "hard",
+      "query": "checkpoint missing",
+      "ranks": {
+        "combined": null,
+        "fts_and": null,
+        "nfkc": null,
+        "no_fts": null,
+        "raw": null,
+        "trigram": null
+      },
+      "target": "R36"
+    }
+  ],
+  "group_top1": {
+    "code": {
+      "combined": 6,
+      "fts_and": 2,
+      "nfkc": 5,
+      "no_fts": 6,
+      "raw": 6,
+      "trigram": 5
+    },
+    "fragment": {
+      "combined": 6,
+      "fts_and": 0,
+      "nfkc": 6,
+      "no_fts": 6,
+      "raw": 6,
+      "trigram": 5
+    },
+    "hard": {
+      "combined": 0,
+      "fts_and": 0,
+      "nfkc": 0,
+      "no_fts": 0,
+      "raw": 0,
+      "trigram": 0
+    },
+    "math": {
+      "combined": 6,
+      "fts_and": 2,
+      "nfkc": 5,
+      "no_fts": 6,
+      "raw": 6,
+      "trigram": 3
+    },
+    "typography": {
+      "combined": 3,
+      "fts_and": 4,
+      "nfkc": 5,
+      "no_fts": 3,
+      "raw": 0,
+      "trigram": 3
+    },
+    "words": {
+      "combined": 6,
+      "fts_and": 6,
+      "nfkc": 0,
+      "no_fts": 6,
+      "raw": 0,
+      "trigram": 0
+    }
+  },
+  "id_roundtrips": 36,
+  "originals": 590,
+  "queries": 36,
+  "raw_originals_only": {
+    "any": 18,
+    "top1": 18
+  },
+  "raw_with_summaries": {
+    "any": 18,
+    "top1": 0
+  },
+  "records": 626
+}

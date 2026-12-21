@@ -1,0 +1,8 @@
+{
+  "mode": "titles",
+  "choices": [
+    "T1",
+    "T5"
+  ],
+  "answer": "No speedup established. Interactive and batch means stayed at 40 and 140 ms (T1). Counts shifted from 500/500 to 800/200, reducing batch share from 50% to 20% (T5). That fully explains the 90-to-60 ms drop. Both versions average 90 ms at 50/50."
+}

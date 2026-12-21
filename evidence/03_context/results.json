@@ -1,0 +1,273 @@
+{
+  "layout_totals_over_12_rotations": {
+    "1024": {
+      "ids_then_quotes": {
+        "first_R99_id": 12,
+        "first_R99_quote": 12,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 48,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 8172
+      },
+      "opening_excerpts": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 11568
+      },
+      "reply_ids": {
+        "first_R99_id": 12,
+        "first_R99_quote": 0,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 6084
+      },
+      "reply_quotes": {
+        "first_R99_id": 12,
+        "first_R99_quote": 12,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 48,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 8172
+      },
+      "titles": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 5736
+      }
+    },
+    "256": {
+      "ids_then_quotes": {
+        "first_R99_id": 4,
+        "first_R99_quote": 0,
+        "first_reply_ids": 16,
+        "first_reply_quotes": 0,
+        "first_threads": 48,
+        "pages": 36,
+        "total_bytes": 8460
+      },
+      "opening_excerpts": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 23,
+        "pages": 77,
+        "total_bytes": 18003
+      },
+      "reply_ids": {
+        "first_R99_id": 4,
+        "first_R99_quote": 0,
+        "first_reply_ids": 16,
+        "first_reply_quotes": 0,
+        "first_threads": 48,
+        "pages": 36,
+        "total_bytes": 8460
+      },
+      "reply_quotes": {
+        "first_R99_id": 3,
+        "first_R99_quote": 3,
+        "first_reply_ids": 9,
+        "first_reply_quotes": 9,
+        "first_threads": 33,
+        "pages": 56,
+        "total_bytes": 12528
+      },
+      "titles": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 52,
+        "pages": 36,
+        "total_bytes": 8112
+      }
+    },
+    "384": {
+      "ids_then_quotes": {
+        "first_R99_id": 8,
+        "first_R99_quote": 0,
+        "first_reply_ids": 30,
+        "first_reply_quotes": 0,
+        "first_threads": 94,
+        "pages": 24,
+        "total_bytes": 8054
+      },
+      "opening_excerpts": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 40,
+        "pages": 48,
+        "total_bytes": 15132
+      },
+      "reply_ids": {
+        "first_R99_id": 8,
+        "first_R99_quote": 0,
+        "first_reply_ids": 30,
+        "first_reply_quotes": 0,
+        "first_threads": 94,
+        "pages": 24,
+        "total_bytes": 7272
+      },
+      "reply_quotes": {
+        "first_R99_id": 5,
+        "first_R99_quote": 5,
+        "first_reply_ids": 20,
+        "first_reply_quotes": 20,
+        "first_threads": 62,
+        "pages": 36,
+        "total_bytes": 10548
+      },
+      "titles": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 99,
+        "pages": 24,
+        "total_bytes": 6924
+      }
+    },
+    "512": {
+      "ids_then_quotes": {
+        "first_R99_id": 12,
+        "first_R99_quote": 0,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 6084
+      },
+      "opening_excerpts": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 60,
+        "pages": 36,
+        "total_bytes": 13944
+      },
+      "reply_ids": {
+        "first_R99_id": 12,
+        "first_R99_quote": 0,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 6084
+      },
+      "reply_quotes": {
+        "first_R99_id": 8,
+        "first_R99_quote": 8,
+        "first_reply_ids": 30,
+        "first_reply_quotes": 30,
+        "first_threads": 97,
+        "pages": 24,
+        "total_bytes": 9360
+      },
+      "titles": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 5736
+      }
+    },
+    "600": {
+      "ids_then_quotes": {
+        "first_R99_id": 12,
+        "first_R99_quote": 6,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 24,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 7123
+      },
+      "opening_excerpts": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 74,
+        "pages": 24,
+        "total_bytes": 12756
+      },
+      "reply_ids": {
+        "first_R99_id": 12,
+        "first_R99_quote": 0,
+        "first_reply_ids": 48,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 6084
+      },
+      "reply_quotes": {
+        "first_R99_id": 10,
+        "first_R99_quote": 10,
+        "first_reply_ids": 38,
+        "first_reply_quotes": 38,
+        "first_threads": 115,
+        "pages": 24,
+        "total_bytes": 9360
+      },
+      "titles": {
+        "first_R99_id": 0,
+        "first_R99_quote": 0,
+        "first_reply_ids": 0,
+        "first_reply_quotes": 0,
+        "first_threads": 144,
+        "pages": 12,
+        "total_bytes": 5736
+      }
+    }
+  },
+  "navigation": {
+    "expanded": "T1 · v112 · recommended R99\nR2 The disk stalled during setup.\nR99 The new timer includes compilation.\nCollapse R2 | Back",
+    "folded": "T1 · v112 · recommended R99\nR2 The disk stalled during setup.\nS1 The group suspects storage.\nOpen R99 | Expand R2 | Back",
+    "fresh_pointer": "R110",
+    "home": "Home · Why did the benchmark slow down? · v112\nT1 Does storage explain the slowdown? > R99 (+1)\nT2 GPU clock at the first batch\nT3 Old and new per-step timing > R12\nT4 Which binary ran on node 5?\nOpen ID | Recommendations T | New | Refresh | Next",
+    "original": "T1 · v112\nR2 The disk stalled during setup.\nR99 The new timer includes compilation.\nBack",
+    "saved_pointer": "R99"
+  },
+  "rank_edits": {
+    "methods": {
+      "frozen_order": {
+        "any_error": 0,
+        "duplicates": 0,
+        "omissions": 0
+      },
+      "live_keyset": {
+        "any_error": 627,
+        "duplicates": 341,
+        "omissions": 286
+      },
+      "live_offset": {
+        "any_error": 572,
+        "duplicates": 572,
+        "omissions": 572
+      }
+    },
+    "trials": 1452
+  },
+  "utf8_chunks": {
+    "bytes": 4050,
+    "characters": 3050,
+    "chunks": 32,
+    "payload_limit": 127
+  }
+}

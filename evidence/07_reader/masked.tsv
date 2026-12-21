@@ -1,0 +1,84 @@
+1	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee attainment because f(x)=x has infimum 0 outside its range (T1, T6).
+2	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase, while both builds ran 1,000 steps in 100 seconds (T5, T3).
+3	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+4	proof	T1,T3	Continuity and a lower bound on (0,1) do not ensure attainment, since for f(x)=x a minimizing sequence can converge to the excluded endpoint 0 (T1, T3).
+5	proof	T1,T3	Attainment is unjustified because even f(x) = x is continuous and bounded below on (0,1) yet its minimizing sequence 1/(n+1) converges to the excluded endpoint 0 (T1, T3).
+6	proof	T1,T3	The assumptions do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x) = x on (0,1) (T1, T3).
+7	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum, since f(x)=x has infimum 0 but never attains it (T1, T6).
+8	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x has infimum 0 but never attains it there (T1, T6).
+9	proof	T1,T3	Attainment is unjustified because a minimizing sequence can converge outside (0,1), as 1/n does for the continuous, bounded-below function f(x)=x with n≥2 (T1, T3).
+10	proof	T1,T3	Attainment is unjustified because a minimizing sequence can converge outside (0,1), as 1/n for n ≥ 2 does for the continuous, bounded-below function f(x) = x (T1, T3).
+11	debug	T3,T5	Only 2.4 timed the 18-second compilation, explaining the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T3, T5).
+12	proof	T1,T3	Attainment is unjustified because a minimizing sequence can converge outside (0,1), as x = 1/n does for f(x) = x with n ≥ 2 (T1, T3).
+13	proof	T1,T3	Attainment is unjustified because a minimizing sequence can converge outside (0,1), as x = 1/n for n ≥ 2 does for the continuous, bounded-below function f(x) = x (T1, T3).
+14	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee a minimum because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x at 0 (T1, T3).
+15	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can approach an excluded endpoint, as with f(x) = x near zero (T1, T3).
+16	debug	T3,T5	Only 2.4 timed compilation, whose 18 seconds explain the entire increase while the same 1,000 steps took 100 seconds on both builds (T3, T5).
+17	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment since a minimizing sequence can approach an excluded endpoint, as for f(x)=x (T1, T3).
+18	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x has infimum 0 but never attains it there (T1, T6).
+19	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x has infimum 0 but never attains it there (T1, T6).
+20	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x at 0 (T1, T3).
+21	debug	T5,T3	Only 2.4 timed the 18-second compilation, accounting for the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+22	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase since both builds took 100 seconds for the same 1,000 steps (T5, T3).
+23	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+24	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire reported increase, while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+25	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence may converge to an excluded endpoint (T1, T3).
+26	debug	T5,T3	Only version 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while 1,000 steps took 100 seconds on both builds (T5, T3).
+27	debug	T5,T3	Both builds took 100 seconds for 1,000 steps, so including 18 seconds of compilation only in 2.4 fully explains the reported 18% increase without showing slower steps (T5, T3).
+28	debug	T5,T3	Both builds took 100 seconds for 1,000 steps, and only 2.4 timed compilation, whose 18 seconds fully explain the reported 18% increase (T5, T3).
+29	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire reported increase since the same 1,000 steps took 100 seconds on both builds (T5, T3).
+30	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+31	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x has infimum 0 but never attains it (T1, T6).
+32	debug	T5,T3	Only 2.4 timed the 18-second compilation, accounting for the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+33	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds fully explain the reported increase while 1,000 steps took 100 seconds on both builds (T5, T3).
+34	proof	T1,T6	Continuity and a lower bound on (0,1) do not ensure a minimum because f(x)=x never attains its infimum of 0 (T1, T6).
+35	debug	T3,T5	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase since the same 1,000 steps took 100 seconds on both builds (T3, T5).
+36	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while both builds took 100 seconds for 1,000 steps (T5, T3).
+37	debug	T5,T3	Only version 2.4 timed the 18 seconds of compilation, which accounts for the entire 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+38	debug	T5,T3	Only 2.4 timed the 18-second compilation, explaining the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+39	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+40	debug	T3,T5	Both builds took 100 seconds for 1,000 steps, so the 18% increase reflects only the inclusion of 18 seconds of compilation in the 2.4 timer (T3, T5).
+41	proof	T1,T3	Continuity and a lower bound on (0,1) do not ensure attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x (T1, T3).
+42	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while both builds ran the same 1,000 steps in 100 seconds (T5, T3).
+43	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase because both builds ran the same 1,000 steps in 100 seconds (T5, T3).
+44	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can approach an excluded endpoint, as for f(x)=x at 0 (T1, T3).
+45	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x at 0 (T1, T3).
+46	debug	T5,T3	Only 2.4 timed its 18-second compilation, accounting for the full 18% increase while both builds took 100 seconds for 1,000 steps (T5, T3).
+47	proof	T1,T6	Continuity and a lower bound on (0,1) do not ensure attainment, since f(x)=x has infimum 0 but never reaches it (T1, T6).
+48	debug	T5,T3	Only 2.4 timed the 18 seconds of compilation, fully explaining the reported 18% increase while both builds ran 1,000 steps in 100 seconds (T5, T3).
+49	debug	T5,T3	Both builds ran 1,000 steps in 100 seconds, so including 18 seconds of compilation only in the 2.4 timer explains the full 18% increase without evidence of slower steps (T5, T3).
+50	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while 1,000 steps took 100 seconds on both builds (T5, T3).
+51	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x has infimum 0 but never attains it there (T1, T6).
+52	debug	T5,T3	Only 2.4 timed its 18-second compilation, fully accounting for the 18% increase while both builds ran 1,000 steps in 100 seconds (T5, T3).
+53	proof	T1,T3	Attainment is unjustified because a minimizing sequence may converge outside (0,1), as with f(x)=x approaching its unattained infimum 0 (T1, T3).
+54	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x) = x (T1, T3).
+55	debug	T5,T3	Only 2.4 timed its 18-second compilation, explaining the entire 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+56	proof	T1,T3	Attainment is unjustified because even f(x) = x is continuous and bounded below on (0,1), yet its minimizing sequences approach the excluded endpoint 0 (T1, T3).
+57	proof	T1,T3	The assumptions do not guarantee a minimum because a minimizing sequence can converge to an excluded endpoint, as for f(x) = x on (0,1) (T1, T3).
+58	debug	T5,T3	Only 2.4 timed its 18-second compilation, accounting for the full 18% increase while 1,000 steps took 100 seconds on both builds (T5, T3).
+59	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum, since f(x)=x has infimum 0 but never attains it (T1, T6).
+60	proof	T1,T6	The assumptions do not guarantee a minimum because f(x) = x is continuous and bounded below on (0,1) but never attains its infimum of 0 (T1, T6).
+61	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee a minimum because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x (T1, T3).
+62	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the entire reported increase, while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+63	debug	T5,T3	Only version 2.4 timed compilation, whose 18 seconds fully explain the 18% increase, while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+64	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee attainment, since f(x)=x has infimum 0 but never reaches it there (T1, T6).
+65	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee attainment because f(x) = x has infimum 0 but never reaches it there (T1, T6).
+66	proof	T1,T3	The assumptions (T1) do not justify the limit step (T3) because f(x) = x on (0,1) has a minimizing sequence 1/(n+1) converging to 0 outside the domain.
+67	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee a minimum because f(x)=x satisfies both assumptions but never attains its infimum of 0 (T1, T6).
+68	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can approach an excluded endpoint, as for f(x)=x (T1, T3).
+69	proof	T1,T3	Continuity and a lower bound on (0,1) do not ensure attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x (T1, T3).
+70	proof	T1,T3	Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x at 0 (T1, T3).
+71	proof	T1,T6	Continuity and a lower bound on (0,1) do not guarantee attainment because f(x)=x has infimum 0 outside its range (T1, T6).
+72	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase, while the same 1,000 steps took 100 seconds on each build (T5, T3).
+73	debug	T3,T5	Only 2.4 timed the 18-second compilation, accounting for the full 18% increase while 1,000 steps took 100 seconds on both builds (T3, T5).
+74	debug	T5,T3	Only 2.4 timed compilation (T5), whose 18 seconds explain the entire 18% increase, with 1,000 steps taking 100 seconds on both builds (T3).
+75	proof	T1,T3	No, a minimizing sequence for f(x) = x on (0,1) can converge to the excluded endpoint 0, so continuity and a lower bound do not guarantee attainment (T1, T3).
+76	debug	T5,T3	Only version 2.4 timed compilation, whose 18 seconds explain the full 18% increase, while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+77	debug	T3,T5	Only 2.4 timed 18 seconds of compilation, explaining the full 18% increase while both builds took 100 seconds for 1,000 steps (T3, T5).
+78	proof	T1,T3	Attainment is not guaranteed because a minimizing sequence can converge outside (0,1), as it does for the continuous, bounded-below function f(x)=x at 0 (T1, T3).
+79	debug	T5,T3	Only version 2.4 timed the 18-second compilation, accounting for the entire 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3).
+80	debug	T5,T3	Only 2.4 timed its 18-second compilation, accounting for the entire 18% increase, while both builds ran the same 1,000 steps in 100 seconds (T5, T3).
+81	debug	T5,T3	Both builds took 100 seconds for 1,000 steps, and only 2.4 timed compilation, whose 18 seconds explain the reported increase without evidence of slower steps (T5, T3).
+82	proof	T1,T3	Attainment is unjustified because a minimizing sequence can converge outside (0,1), as for the continuous, bounded-below function f(x)=x approaching zero (T1, T3).
+83	debug	T3,T5	Including 18 seconds of compilation only in the 2.4 timer explains the entire reported increase, while the same 1,000 steps took 100 seconds on both builds (T3, T5).
+84	debug	T5,T3	Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase, while both builds ran 1,000 steps in 100 seconds (T5, T3).

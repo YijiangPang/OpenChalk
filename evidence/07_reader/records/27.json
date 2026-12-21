@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 1,
+    "count_shift": 2,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "The assumptions do not guarantee attainment because a minimizing sequence can converge to an excluded endpoint, as for f(x) = x on (0,1) (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 1,
+    "count_shift": 0,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Both builds took 100 seconds for 1,000 steps, and only 2.4 timed compilation, whose 18 seconds fully explain the reported 18% increase (T5, T3)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "case": "debug",
+    "order": 0,
+    "count_shift": 3,
+    "selected": [
+      "T3",
+      "T5"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase since the same 1,000 steps took 100 seconds on both builds (T3, T5)."
+  },
+  {
+    "case": "proof",
+    "order": 4,
+    "count_shift": 2,
+    "selected": [
+      "T1",
+      "T6"
+    ],
+    "answer": "The assumptions do not guarantee a minimum because f(x) = x is continuous and bounded below on (0,1) but never attains its infimum of 0 (T1, T6)."
+  }
+]

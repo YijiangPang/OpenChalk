@@ -1,0 +1,12 @@
+{
+  "entry": [
+    "S1",
+    "Jo",
+    "T1",
+    "Interactive stayed at 40 ms and batch at 140 ms. Batch share fell from 50% to 20%, explaining all 30 ms. No speedup shown."
+  ],
+  "recommend": [
+    "R3",
+    "T5"
+  ]
+}

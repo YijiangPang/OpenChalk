@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 3,
+    "count_shift": 0,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "The assumptions do not guarantee a minimum because a minimizing sequence can converge to an excluded endpoint, as for f(x) = x on (0,1) (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 2,
+    "count_shift": 2,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only version 2.4 timed the 18 seconds of compilation, which accounts for the entire 18% increase while the same 1,000 steps took 100 seconds on both builds (T5, T3)."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 2,
+    "count_shift": 3,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Attainment is unjustified because even f(x) = x is continuous and bounded below on (0,1), yet its minimizing sequences approach the excluded endpoint 0 (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 4,
+    "count_shift": 4,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Both builds took 100 seconds for 1,000 steps, so including 18 seconds of compilation only in 2.4 fully explains the reported 18% increase without showing slower steps (T5, T3)."
+  }
+]

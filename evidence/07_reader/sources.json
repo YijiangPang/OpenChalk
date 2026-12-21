@@ -1,0 +1,18 @@
+{
+  "debug": {
+    "T1": "An unrelated process stalled the disk for 0.1 seconds during setup, before either timer began.",
+    "T2": "Three repeats with the original harness reported totals of 100 seconds on 2.3 and 118 on 2.4.",
+    "T3": "The same 1000 measured steps took 100 seconds on each build. A separate compilation trace records 18 seconds on 2.4.",
+    "T4": "GPU utilization fell briefly during setup and returned to baseline before the measured steps.",
+    "T5": "Version 2.3 starts its timer after compilation. Version 2.4 starts before compilation. Both stop after the last step.",
+    "T6": "On a different host I measured 91 seconds with a warm cache. I did not record the version."
+  },
+  "proof": {
+    "T1": "The domain is (0,1). The function is continuous and bounded below. No endpoint value is assumed.",
+    "T2": "If an interior differentiable minimum exists, its derivative is zero.",
+    "T3": "The author takes a sequence approaching the infimum and asserts its limiting point belongs to the domain.",
+    "T4": "Continuity on a closed bounded interval guarantees attainment. This argument uses compactness.",
+    "T5": "A finite lower bound ensures the infimum is finite for a nonempty, real-valued domain.",
+    "T6": "On (0,1) consider f(x)=x. Its infimum is 0 and every permitted point has positive value."
+  }
+}

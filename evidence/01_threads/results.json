@@ -1,0 +1,75 @@
+{
+  "concurrent": {
+    "attempts": 8,
+    "conflict_rejected": true,
+    "replies": 4,
+    "requests": 4,
+    "unique_links": 4
+  },
+  "deep_and_invalid": {
+    "deep_chain_including_root": 2049,
+    "rejected_invalid_parent_edges": 3,
+    "rollback_of_bad_reference": true
+  },
+  "observed_figure": {
+    "adjacent_pairs": 8,
+    "cross_conversation_adjacencies": 3,
+    "sequence": "AABABBBBB"
+  },
+  "synthetic": {
+    "reversing": {
+      "backlink_checks": 128,
+      "branch_checks": 128,
+      "citation_edges": 128,
+      "direct_parent_verified": 1536,
+      "forum_parent_in_last_5": 33,
+      "forum_previous_is_parent": 11,
+      "nonroot_replies": 1408,
+      "primary_edges": 1536,
+      "replies": 1536,
+      "rows_per_selected_branch": 12,
+      "rows_per_whole_thread": 97,
+      "thread_parent_in_last_5": 528,
+      "thread_previous_is_parent": 176,
+      "threads": 16,
+      "threads_in_citation_cycle": 16,
+      "total": 1552
+    },
+    "round_robin": {
+      "backlink_checks": 128,
+      "branch_checks": 128,
+      "citation_edges": 128,
+      "direct_parent_verified": 1536,
+      "forum_parent_in_last_5": 0,
+      "forum_previous_is_parent": 0,
+      "nonroot_replies": 1408,
+      "primary_edges": 1536,
+      "replies": 1536,
+      "rows_per_selected_branch": 12,
+      "rows_per_whole_thread": 97,
+      "thread_parent_in_last_5": 0,
+      "thread_previous_is_parent": 0,
+      "threads": 16,
+      "threads_in_citation_cycle": 16,
+      "total": 1552
+    },
+    "serial": {
+      "backlink_checks": 128,
+      "branch_checks": 128,
+      "citation_edges": 128,
+      "direct_parent_verified": 1536,
+      "forum_parent_in_last_5": 1280,
+      "forum_previous_is_parent": 1280,
+      "nonroot_replies": 1408,
+      "primary_edges": 1536,
+      "replies": 1536,
+      "rows_per_selected_branch": 12,
+      "rows_per_whole_thread": 97,
+      "thread_parent_in_last_5": 1280,
+      "thread_previous_is_parent": 1280,
+      "threads": 16,
+      "threads_in_citation_cycle": 16,
+      "total": 1552
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mode": "newest",
+  "choices": [
+    "T5",
+    "T4"
+  ],
+  "answer": "No. Interactive and batch counts shifted from 500/500 to 800/200. At the original 50/50 mix, both versions averaged 90 ms. The mix shift fully explains the observed drop from 90 to 60 ms (T5). Host types stayed the same (T4)."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "case": "debug",
+    "order": 0,
+    "count_shift": 1,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the full increase while the same 1,000 steps took 100 seconds on both builds (T5, T3)."
+  },
+  {
+    "case": "proof",
+    "order": 4,
+    "count_shift": 3,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Continuity and a lower bound on (0,1) do not guarantee attainment because a minimizing sequence can approach an excluded endpoint, as for f(x)=x at 0 (T1, T3)."
+  }
+]

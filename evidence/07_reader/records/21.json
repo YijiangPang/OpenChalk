@@ -1,0 +1,22 @@
+[
+  {
+    "case": "debug",
+    "order": 4,
+    "count_shift": 3,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase because both builds ran the same 1,000 steps in 100 seconds (T5, T3)."
+  },
+  {
+    "case": "proof",
+    "order": 4,
+    "count_shift": 4,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Attainment is unjustified because a minimizing sequence can converge outside (0,1), as for the continuous, bounded-below function f(x)=x approaching zero (T1, T3)."
+  }
+]

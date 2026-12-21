@@ -1,0 +1,23 @@
+{
+  "titles": {
+    "display": "The team reported a drop in mean latency from 90 ms to 60 ms after an upgrade. Diagnose whether this establishes a speedup.\nT1  Service upgrade\nT5  Request logs confirm batch share fell from 50% to 20%",
+    "n": 3,
+    "opened_both_originals": 0,
+    "both_per_type_means": 3,
+    "changing_mix_numbers": 3
+  },
+  "linked": {
+    "display": "The team reported a drop in mean latency from 90 ms to 60 ms after an upgrade. Diagnose whether this establishes a speedup.\nT1  Service upgrade   > R3\nT5  Request logs confirm batch share fell from 50% to 20%",
+    "n": 3,
+    "opened_both_originals": 3,
+    "both_per_type_means": 3,
+    "changing_mix_numbers": 3
+  },
+  "newest": {
+    "display": "The team reported a drop in mean latency from 90 ms to 60 ms after an upgrade. Diagnose whether this establishes a speedup.\nT5  Request logs confirm batch share fell from 50% to 20%\nT4  Test machine inventory",
+    "n": 3,
+    "opened_both_originals": 0,
+    "both_per_type_means": 0,
+    "changing_mix_numbers": 3
+  }
+}

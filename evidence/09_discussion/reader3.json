@@ -1,0 +1,8 @@
+{
+  "mode": "newest",
+  "choices": [
+    "T5",
+    "T4"
+  ],
+  "answer": "No speedup is established. Interactive and batch counts changed from 500/500 to 800/200, reducing batch share from 50% to 20%. Both versions averaged 90 ms at the original mix. The shift fully explains the drop to 60 ms (T5). Host types matched (T4)."
+}

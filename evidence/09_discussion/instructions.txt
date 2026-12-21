@@ -1,0 +1,3 @@
+Study a single case using only the following commands from research/09_discussion. Do not inspect other files.
+Run python reader.py N to see your page. Choose any two different IDs presented on the page with a T or R prefix. Open them with python reader.py N ID1 ID2. That uses your full reading budget.
+Answer the question in up to 45 words citing the IDs you opened. Include all relevant measured inputs that you can verify. Do not invent evidence. Save with python reader.py N "your answer". Return only OK.

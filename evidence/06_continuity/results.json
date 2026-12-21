@@ -1,0 +1,220 @@
+{
+  "follow_and_retry": {
+    "checkpoints": {
+      "observer/inbox": 0,
+      "worker/changes": 0,
+      "worker/inbox": 13
+    },
+    "conflicting_request_rejected": true,
+    "current_follow": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "empty_batch_checkpoint": 16,
+    "event_time_pages": [
+      [
+        [
+          2,
+          5
+        ],
+        5
+      ],
+      [
+        [
+          7,
+          8
+        ],
+        8
+      ],
+      [
+        [
+          10,
+          11
+        ],
+        13
+      ]
+    ],
+    "expected": [
+      2,
+      5,
+      7,
+      8,
+      10,
+      11
+    ],
+    "extra_entries": 0,
+    "latest_start": [
+      2,
+      7,
+      10,
+      11
+    ],
+    "next_batch": [
+      14
+    ],
+    "retried_writes": 100,
+    "stale_ack_rejected": true,
+    "through": 13
+  },
+  "interrupted_pages": {
+    "runs": [
+      {
+        "cases": 48,
+        "cases_affected": 24,
+        "largest_error": 1,
+        "method": "ack_before",
+        "missed": 24,
+        "page_size": 1,
+        "repeated": 0
+      },
+      {
+        "cases": 48,
+        "cases_affected": 24,
+        "largest_error": 1,
+        "method": "ack_after",
+        "missed": 0,
+        "page_size": 1,
+        "repeated": 24
+      },
+      {
+        "cases": 48,
+        "cases_affected": 0,
+        "largest_error": 0,
+        "method": "atomic_local",
+        "missed": 0,
+        "page_size": 1,
+        "repeated": 0
+      },
+      {
+        "cases": 36,
+        "cases_affected": 24,
+        "largest_error": 2,
+        "method": "ack_before",
+        "missed": 36,
+        "page_size": 2,
+        "repeated": 0
+      },
+      {
+        "cases": 36,
+        "cases_affected": 24,
+        "largest_error": 2,
+        "method": "ack_after",
+        "missed": 0,
+        "page_size": 2,
+        "repeated": 36
+      },
+      {
+        "cases": 36,
+        "cases_affected": 0,
+        "largest_error": 0,
+        "method": "atomic_local",
+        "missed": 0,
+        "page_size": 2,
+        "repeated": 0
+      },
+      {
+        "cases": 30,
+        "cases_affected": 24,
+        "largest_error": 4,
+        "method": "ack_before",
+        "missed": 60,
+        "page_size": 4,
+        "repeated": 0
+      },
+      {
+        "cases": 30,
+        "cases_affected": 24,
+        "largest_error": 4,
+        "method": "ack_after",
+        "missed": 0,
+        "page_size": 4,
+        "repeated": 60
+      },
+      {
+        "cases": 30,
+        "cases_affected": 0,
+        "largest_error": 0,
+        "method": "atomic_local",
+        "missed": 0,
+        "page_size": 4,
+        "repeated": 0
+      },
+      {
+        "cases": 27,
+        "cases_affected": 24,
+        "largest_error": 8,
+        "method": "ack_before",
+        "missed": 108,
+        "page_size": 8,
+        "repeated": 0
+      },
+      {
+        "cases": 27,
+        "cases_affected": 24,
+        "largest_error": 8,
+        "method": "ack_after",
+        "missed": 0,
+        "page_size": 8,
+        "repeated": 108
+      },
+      {
+        "cases": 27,
+        "cases_affected": 0,
+        "largest_error": 0,
+        "method": "atomic_local",
+        "missed": 0,
+        "page_size": 8,
+        "repeated": 0
+      }
+    ],
+    "updates": 24
+  },
+  "pagination": {
+    "initial": 48,
+    "interleaved_appends": 33,
+    "late_backdated_import": {
+      "revision": [
+        84
+      ],
+      "timestamp_id": []
+    },
+    "methods": {
+      "bounded_revision": {
+        "distinct_initial": 48,
+        "later": 0,
+        "missed_initial": 0,
+        "repeated": 0,
+        "returned": 48
+      },
+      "newest_offset": {
+        "distinct_initial": 15,
+        "later": 0,
+        "missed_initial": 33,
+        "repeated": 33,
+        "returned": 48
+      },
+      "timestamp_gt": {
+        "distinct_initial": 24,
+        "later": 16,
+        "missed_initial": 24,
+        "repeated": 0,
+        "returned": 40
+      },
+      "timestamp_id_bounded": {
+        "distinct_initial": 48,
+        "later": 0,
+        "missed_initial": 0,
+        "repeated": 0,
+        "returned": 48
+      }
+    },
+    "page_size": 4,
+    "polls": 12
+  }
+}

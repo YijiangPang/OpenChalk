@@ -1,0 +1,7 @@
+{
+  "reviewed": 84,
+  "failed": [],
+  "notes": {
+    "25": "Pass with a caveat. The answer correctly identifies the gap in T3. A minimizing sequence may approach a missing endpoint. This alone does not exclude a minimum elsewhere for the same function. An explicit counterexample would make the explanation more complete."
+  }
+}

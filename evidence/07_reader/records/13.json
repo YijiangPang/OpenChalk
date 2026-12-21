@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 5,
+    "count_shift": 2,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Attainment is unjustified because a minimizing sequence can converge outside (0,1), as x = 1/n does for f(x) = x with n \u2265 2 (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 3,
+    "count_shift": 5,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the full 18% increase, while the same 1,000 steps took 100 seconds on each build (T5, T3)."
+  }
+]

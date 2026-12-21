@@ -1,0 +1,12 @@
+{
+  "entry": [
+    "R3",
+    "Noor",
+    "T1",
+    "Interactive requests averaged 40 ms on both versions and batch requests averaged 140 ms on both. These are the only types, so the overall mean is 40 + 100 \u00d7 batch share in ms. The reported means imply a drop in batch share from 50% to 20%, fully explaining the 30 ms drop with no speedup in either type. Can we confirm those shares from counts?"
+  ],
+  "recommend": [
+    "T1",
+    "R2"
+  ]
+}

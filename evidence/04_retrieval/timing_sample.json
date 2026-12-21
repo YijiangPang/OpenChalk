@@ -1,0 +1,36 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "records": [
+    {
+      "total_records": 626,
+      "base_bytes": 114688,
+      "additional_fts5_bytes": 81920,
+      "median_ms": {
+        "scan": 0.1553,
+        "mixed": 0.1102,
+        "token_index_only": 0.0112
+      }
+    },
+    {
+      "total_records": 6626,
+      "base_bytes": 1753088,
+      "additional_fts5_bytes": 892928,
+      "median_ms": {
+        "scan": 3.2022,
+        "mixed": 2.2007,
+        "token_index_only": 0.0156
+      }
+    },
+    {
+      "total_records": 60626,
+      "base_bytes": 17342464,
+      "additional_fts5_bytes": 9129984,
+      "median_ms": {
+        "scan": 30.8107,
+        "mixed": 23.0458,
+        "token_index_only": 0.0888
+      }
+    }
+  ]
+}

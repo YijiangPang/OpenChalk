@@ -1,0 +1,8 @@
+[
+["T1","Kai","Service upgrade","The upgraded binary might be faster. Any evidence by workload?"],
+["R1","Mel","T1","The upgrade changed the cache path. My first guess is a cache win."],
+["R2","Lee","R1","The cache hit rate is only available on the new version."],
+["T2","Mel","Sampling issues","Raw extraction job finished normally on both dates."],
+["T3","Lee","Regional outages","The availability report had no change."],
+["T4","Kai","Test machine inventory","The host types used by the benchmark are the same."]
+]

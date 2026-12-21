@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 1,
+    "count_shift": null,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "No, a minimizing sequence for f(x) = x on (0,1) can converge to the excluded endpoint 0, so continuity and a lower bound do not guarantee attainment (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 5,
+    "count_shift": null,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the entire reported increase, while the same 1,000 steps took 100 seconds on both builds (T5, T3)."
+  }
+]

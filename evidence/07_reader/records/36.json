@@ -1,0 +1,22 @@
+[
+  {
+    "case": "debug",
+    "order": 0,
+    "count_shift": 0,
+    "selected": [
+      "T3",
+      "T5"
+    ],
+    "answer": "Only 2.4 timed the 18-second compilation, accounting for the full 18% increase while 1,000 steps took 100 seconds on both builds (T3, T5)."
+  },
+  {
+    "case": "proof",
+    "order": 2,
+    "count_shift": 0,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Attainment is unjustified because a minimizing sequence may converge outside (0,1), as with f(x)=x approaching its unattained infimum 0 (T1, T3)."
+  }
+]

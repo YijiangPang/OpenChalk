@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 3,
+    "count_shift": 1,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Attainment is not guaranteed because a minimizing sequence can converge outside (0,1), as it does for the continuous, bounded-below function f(x)=x at 0 (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 1,
+    "count_shift": 4,
+    "selected": [
+      "T3",
+      "T5"
+    ],
+    "answer": "Including 18 seconds of compilation only in the 2.4 timer explains the entire reported increase, while the same 1,000 steps took 100 seconds on both builds (T3, T5)."
+  }
+]

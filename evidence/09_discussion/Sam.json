@@ -1,0 +1,11 @@
+{
+  "entry": [
+    "T5",
+    "Sam",
+    "Request logs confirm batch share fell from 50% to 20%",
+    "The logs show 500 interactive and 500 batch requests before the upgrade, then 800 interactive and 200 batch after. Using Noor\u2019s per-type means (R3), both versions average 90 ms at the original 50/50 mix. The mix shift fully explains the 30 ms drop. Compare versions at a fixed mix to assess speedup."
+  ],
+  "recommend": [
+    "R3"
+  ]
+}

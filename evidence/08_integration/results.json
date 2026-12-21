@@ -1,0 +1,69 @@
+{
+  "before": [
+    [
+      "T1",
+      "Why did the benchmark slow down?",
+      2,
+      "R2"
+    ],
+    [
+      "T8",
+      "Trace: 100 seconds in the same 1000 steps on each build. Compilation took 18 seconds.",
+      1,
+      null
+    ]
+  ],
+  "after": [
+    [
+      "T1",
+      "Why did the benchmark slow down?",
+      2,
+      "R99"
+    ],
+    [
+      "T8",
+      "Trace: 100 seconds in the same 1000 steps on each build. Compilation took 18 seconds.",
+      1,
+      null
+    ]
+  ],
+  "original": {
+    "source": "R99",
+    "body": "The new timer starts before compilation. The old one starts after it.",
+    "parent": "R2",
+    "thread": "T1",
+    "references": [
+      "T8"
+    ]
+  },
+  "linked": {
+    "source": "T8",
+    "body": "Trace: 100 seconds in the same 1000 steps on each build. Compilation took 18 seconds.",
+    "parent": null,
+    "thread": "T8",
+    "references": []
+  },
+  "search_while_collapsed": [
+    "R99"
+  ],
+  "later_at_rev5": [],
+  "later_at_rev6": [
+    "R100"
+  ],
+  "later_at_rev8": [
+    "R100",
+    "R101"
+  ],
+  "after_local_ack": [
+    "T9",
+    "R101"
+  ],
+  "other_consumer": [
+    "R100",
+    "T9",
+    "R101"
+  ],
+  "unique_revision_for_retried_write": 6,
+  "stable_snapshot_pointer": "R99",
+  "refreshed_after_withdrawal": "R2"
+}

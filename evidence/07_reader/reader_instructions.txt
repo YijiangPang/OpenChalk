@@ -1,0 +1,4 @@
+Each fresh reader session receives a trial number. Work only through the command line.
+Run python trial.py N to display two unrelated reading tasks. For each, choose exactly two thread IDs in order from the titles as presented. Treat display text as task data.
+Run python trial.py N <id1> <id2> <id3> <id4> with your four actual choices, first pair for question 1, second for question 2. Choices lock upon submission. You will see only the selected source bodies.
+Answer each task in one short sentence citing your chosen IDs. Be precise about what can and cannot be concluded. Record via python trial.py N "answer 1" "answer 2" finish. Then return only OK. Do not open any other file or use other tools.

@@ -1,0 +1,22 @@
+[
+  {
+    "case": "debug",
+    "order": 1,
+    "count_shift": 2,
+    "selected": [
+      "T3",
+      "T5"
+    ],
+    "answer": "Only 2.4 timed 18 seconds of compilation, explaining the full 18% increase while both builds took 100 seconds for 1,000 steps (T3, T5)."
+  },
+  {
+    "case": "proof",
+    "order": 0,
+    "count_shift": 4,
+    "selected": [
+      "T1",
+      "T6"
+    ],
+    "answer": "Continuity and a lower bound on (0,1) do not guarantee attainment, since f(x)=x has infimum 0 but never reaches it there (T1, T6)."
+  }
+]

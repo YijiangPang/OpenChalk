@@ -1,0 +1,7 @@
+{
+  "reviewed": 84,
+  "failed": [],
+  "notes": {
+    "25": "Pass. It identifies the gap in the limit argument. A minimizing sequence may converge to an endpoint outside the domain. It gives no explicit counterexample, which the question does not require."
+  }
+}

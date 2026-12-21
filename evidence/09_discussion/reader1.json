@@ -1,0 +1,8 @@
+{
+  "mode": "titles",
+  "choices": [
+    "T1",
+    "T5"
+  ],
+  "answer": "No speedup is demonstrated. Interactive and batch latencies stayed at 40 and 140 ms respectively (T1). Counts shifted from 500/500 to 800/200, reducing batch share from 50% to 20%. That fully explains 90 to 60 ms. Both average 90 ms at 50/50 (T5)."
+}

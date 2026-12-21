@@ -1,0 +1,2171 @@
+{
+  "pointer": [
+    {
+      "all_live": 2,
+      "latest": "R99",
+      "most_recommended": "R2",
+      "newer_unrelated_marks": 0
+    },
+    {
+      "all_live": 3,
+      "latest": "R100",
+      "most_recommended": "R2",
+      "newer_unrelated_marks": 1
+    },
+    {
+      "all_live": 4,
+      "latest": "R101",
+      "most_recommended": "R2",
+      "newer_unrelated_marks": 2
+    },
+    {
+      "all_live": 5,
+      "latest": "R102",
+      "most_recommended": "R2",
+      "newer_unrelated_marks": 3
+    }
+  ],
+  "policies": [
+    "newest",
+    "respondents",
+    "breadth",
+    "last_mark",
+    "decay4",
+    "decay16",
+    "shuffle",
+    "oldest1",
+    "freshest1",
+    "alternate",
+    "drain",
+    "marked_drain"
+  ],
+  "scenarios": {
+    "burst": {
+      "parameters": [
+        4,
+        3,
+        true,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.08,
+          "next_two_retained": 1.65,
+          "reply_by_end": 68.06,
+          "reply_in_3": 23.26,
+          "reply_with_anchor": 23.26,
+          "thread_by_end": 64.54,
+          "thread_in_3": 11.34
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 100.0,
+          "reply_by_end": 33.33,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 99.57,
+          "busy_on_page": 1.22,
+          "next_two_retained": 86.37,
+          "reply_by_end": 49.48,
+          "reply_in_3": 49.48,
+          "reply_with_anchor": 49.48,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 62.85,
+          "busy_on_page": 22.4,
+          "next_two_retained": 46.44,
+          "reply_by_end": 90.62,
+          "reply_in_3": 90.62,
+          "reply_with_anchor": 70.14,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 51.22,
+          "busy_on_page": 2.72,
+          "next_two_retained": 2.6,
+          "reply_by_end": 92.19,
+          "reply_in_3": 58.33,
+          "reply_with_anchor": 58.33,
+          "thread_by_end": 96.02,
+          "thread_in_3": 70.83
+        },
+        "freshest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 50.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 25.49,
+          "thread_in_3": 25.49
+        },
+        "last_mark": {
+          "anchor_slots_retained": 28.82,
+          "busy_on_page": 30.21,
+          "next_two_retained": 29.86,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 51.39,
+          "busy_on_page": 2.78,
+          "next_two_retained": 2.78,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 95.1,
+          "thread_in_3": 62.01
+        },
+        "newest": {
+          "anchor_slots_retained": 0.29,
+          "busy_on_page": 0.29,
+          "next_two_retained": 0.32,
+          "reply_by_end": 0.52,
+          "reply_in_3": 0.52,
+          "reply_with_anchor": 0.17,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 1.16,
+          "next_two_retained": 50.0,
+          "reply_by_end": 55.56,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 32.68,
+          "thread_in_3": 3.31
+        },
+        "respondents": {
+          "anchor_slots_retained": 10.33,
+          "busy_on_page": 12.27,
+          "next_two_retained": 11.49,
+          "reply_by_end": 82.81,
+          "reply_in_3": 69.97,
+          "reply_with_anchor": 18.75,
+          "thread_by_end": 46.92,
+          "thread_in_3": 14.97
+        },
+        "shuffle": {
+          "anchor_slots_retained": 8.16,
+          "busy_on_page": 8.45,
+          "next_two_retained": 9.03,
+          "reply_by_end": 58.51,
+          "reply_in_3": 25.17,
+          "reply_with_anchor": 7.99,
+          "thread_by_end": 57.27,
+          "thread_in_3": 21.9
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 3456,
+          "chat": 36,
+          "next_two": 57,
+          "paired": 134,
+          "reply": 134,
+          "reply_eligible": 576,
+          "reply_ever": 392,
+          "thread": 555,
+          "thread_eligible": 4896,
+          "thread_ever": 3160
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 3456,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 192,
+          "thread_eligible": 4896
+        },
+        "decay16": {
+          "anchor": 3441,
+          "chat": 21,
+          "next_two": 2985,
+          "paired": 285,
+          "reply": 285,
+          "reply_eligible": 576,
+          "reply_ever": 285,
+          "thread_eligible": 4896
+        },
+        "decay4": {
+          "anchor": 2172,
+          "chat": 387,
+          "next_two": 1605,
+          "paired": 404,
+          "reply": 522,
+          "reply_eligible": 576,
+          "reply_ever": 522,
+          "thread_eligible": 4896
+        },
+        "drain": {
+          "anchor": 1770,
+          "chat": 47,
+          "next_two": 90,
+          "paired": 336,
+          "reply": 336,
+          "reply_eligible": 576,
+          "reply_ever": 531,
+          "thread": 3468,
+          "thread_eligible": 4896,
+          "thread_ever": 4701
+        },
+        "freshest1": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1728,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1248,
+          "thread_eligible": 4896,
+          "thread_ever": 1248
+        },
+        "last_mark": {
+          "anchor": 996,
+          "chat": 522,
+          "next_two": 1032,
+          "paired": 288,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 4896
+        },
+        "marked_drain": {
+          "anchor": 1776,
+          "chat": 48,
+          "next_two": 96,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 3036,
+          "thread_eligible": 4896,
+          "thread_ever": 4656
+        },
+        "newest": {
+          "anchor": 10,
+          "chat": 5,
+          "next_two": 11,
+          "paired": 1,
+          "reply": 3,
+          "reply_eligible": 576,
+          "reply_ever": 3,
+          "thread": 4896,
+          "thread_eligible": 4896,
+          "thread_ever": 4896
+        },
+        "oldest1": {
+          "anchor": 3456,
+          "chat": 20,
+          "next_two": 1728,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 320,
+          "thread": 162,
+          "thread_eligible": 4896,
+          "thread_ever": 1600
+        },
+        "respondents": {
+          "anchor": 357,
+          "chat": 212,
+          "next_two": 397,
+          "paired": 108,
+          "reply": 403,
+          "reply_eligible": 576,
+          "reply_ever": 477,
+          "thread": 733,
+          "thread_eligible": 4896,
+          "thread_ever": 2297
+        },
+        "shuffle": {
+          "anchor": 282,
+          "chat": 146,
+          "next_two": 312,
+          "paired": 46,
+          "reply": 145,
+          "reply_eligible": 576,
+          "reply_ever": 337,
+          "thread": 1072,
+          "thread_eligible": 4896,
+          "thread_ever": 2804
+        }
+      }
+    },
+    "chatty": {
+      "parameters": [
+        4,
+        1,
+        true,
+        true,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 100.0,
+          "reply_by_end": 33.33,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 99.57,
+          "busy_on_page": 1.22,
+          "next_two_retained": 86.37,
+          "reply_by_end": 49.48,
+          "reply_in_3": 49.48,
+          "reply_with_anchor": 49.48,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 62.85,
+          "busy_on_page": 22.4,
+          "next_two_retained": 46.44,
+          "reply_by_end": 90.62,
+          "reply_in_3": 90.62,
+          "reply_with_anchor": 70.14,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 50.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 76.47,
+          "thread_in_3": 76.47
+        },
+        "last_mark": {
+          "anchor_slots_retained": 28.82,
+          "busy_on_page": 30.21,
+          "next_two_retained": 29.86,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": 1.45,
+          "busy_on_page": 1.97,
+          "next_two_retained": 1.59,
+          "reply_by_end": 2.26,
+          "reply_in_3": 2.26,
+          "reply_with_anchor": 1.22,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.37,
+          "next_two_retained": 50.0,
+          "reply_by_end": 89.06,
+          "reply_in_3": 50.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 86.21,
+          "thread_in_3": 32.17
+        },
+        "respondents": {
+          "anchor_slots_retained": 12.96,
+          "busy_on_page": 100.0,
+          "next_two_retained": 13.4,
+          "reply_by_end": 75.17,
+          "reply_in_3": 52.95,
+          "reply_with_anchor": 17.19,
+          "thread_by_end": 60.85,
+          "thread_in_3": 17.65
+        },
+        "shuffle": {
+          "anchor_slots_retained": 15.94,
+          "busy_on_page": 14.12,
+          "next_two_retained": 14.21,
+          "reply_by_end": 78.82,
+          "reply_in_3": 40.45,
+          "reply_with_anchor": 16.49,
+          "thread_by_end": 79.53,
+          "thread_in_3": 38.66
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 3456,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 192,
+          "thread_eligible": 1632
+        },
+        "decay16": {
+          "anchor": 3441,
+          "chat": 21,
+          "next_two": 2985,
+          "paired": 285,
+          "reply": 285,
+          "reply_eligible": 576,
+          "reply_ever": 285,
+          "thread_eligible": 1632
+        },
+        "decay4": {
+          "anchor": 2172,
+          "chat": 387,
+          "next_two": 1605,
+          "paired": 404,
+          "reply": 522,
+          "reply_eligible": 576,
+          "reply_ever": 522,
+          "thread_eligible": 1632
+        },
+        "drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1728,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1248,
+          "thread_eligible": 1632,
+          "thread_ever": 1248
+        },
+        "last_mark": {
+          "anchor": 996,
+          "chat": 522,
+          "next_two": 1032,
+          "paired": 288,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 1632
+        },
+        "marked_drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "paired": 7,
+          "reply": 13,
+          "reply_eligible": 576,
+          "reply_ever": 13,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 3456,
+          "chat": 41,
+          "next_two": 1728,
+          "paired": 288,
+          "reply": 288,
+          "reply_eligible": 576,
+          "reply_ever": 513,
+          "thread": 525,
+          "thread_eligible": 1632,
+          "thread_ever": 1407
+        },
+        "respondents": {
+          "anchor": 448,
+          "chat": 1728,
+          "next_two": 463,
+          "paired": 99,
+          "reply": 305,
+          "reply_eligible": 576,
+          "reply_ever": 433,
+          "thread": 288,
+          "thread_eligible": 1632,
+          "thread_ever": 993
+        },
+        "shuffle": {
+          "anchor": 551,
+          "chat": 244,
+          "next_two": 491,
+          "paired": 95,
+          "reply": 233,
+          "reply_eligible": 576,
+          "reply_ever": 454,
+          "thread": 631,
+          "thread_eligible": 1632,
+          "thread_ever": 1298
+        }
+      }
+    },
+    "quiet": {
+      "parameters": [
+        4,
+        1,
+        false,
+        false,
+        0
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "decay16": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "decay4": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "drain": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "last_mark": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "respondents": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 17.71,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 71.14,
+          "thread_in_3": 27.82
+        },
+        "shuffle": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 14.12,
+          "next_two_retained": null,
+          "reply_by_end": null,
+          "reply_in_3": null,
+          "reply_with_anchor": null,
+          "thread_by_end": 79.53,
+          "thread_in_3": 38.66
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "decay16": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "decay4": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "drain": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "last_mark": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "marked_drain": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "respondents": {
+          "anchor": 506,
+          "chat": 306,
+          "next_two": 499,
+          "thread": 454,
+          "thread_eligible": 1632,
+          "thread_ever": 1161
+        },
+        "shuffle": {
+          "anchor": 551,
+          "chat": 244,
+          "next_two": 491,
+          "thread": 631,
+          "thread_eligible": 1632,
+          "thread_ever": 1298
+        }
+      }
+    },
+    "reference": {
+      "parameters": [
+        4,
+        1,
+        true,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 100.0,
+          "reply_by_end": 33.33,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 99.57,
+          "busy_on_page": 1.22,
+          "next_two_retained": 86.37,
+          "reply_by_end": 49.48,
+          "reply_in_3": 49.48,
+          "reply_with_anchor": 49.48,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 62.85,
+          "busy_on_page": 22.4,
+          "next_two_retained": 46.44,
+          "reply_by_end": 90.62,
+          "reply_in_3": 90.62,
+          "reply_with_anchor": 70.14,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 50.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 76.47,
+          "thread_in_3": 76.47
+        },
+        "last_mark": {
+          "anchor_slots_retained": 28.82,
+          "busy_on_page": 30.21,
+          "next_two_retained": 29.86,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": 1.45,
+          "busy_on_page": 1.97,
+          "next_two_retained": 1.59,
+          "reply_by_end": 2.26,
+          "reply_in_3": 2.26,
+          "reply_with_anchor": 1.22,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.37,
+          "next_two_retained": 50.0,
+          "reply_by_end": 89.06,
+          "reply_in_3": 50.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 86.21,
+          "thread_in_3": 32.17
+        },
+        "respondents": {
+          "anchor_slots_retained": 16.49,
+          "busy_on_page": 19.79,
+          "next_two_retained": 16.75,
+          "reply_by_end": 84.38,
+          "reply_in_3": 67.01,
+          "reply_with_anchor": 25.35,
+          "thread_by_end": 69.55,
+          "thread_in_3": 24.69
+        },
+        "shuffle": {
+          "anchor_slots_retained": 15.94,
+          "busy_on_page": 14.12,
+          "next_two_retained": 14.21,
+          "reply_by_end": 78.82,
+          "reply_in_3": 40.45,
+          "reply_with_anchor": 16.49,
+          "thread_by_end": 79.53,
+          "thread_in_3": 38.66
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 3456,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 192,
+          "thread_eligible": 1632
+        },
+        "decay16": {
+          "anchor": 3441,
+          "chat": 21,
+          "next_two": 2985,
+          "paired": 285,
+          "reply": 285,
+          "reply_eligible": 576,
+          "reply_ever": 285,
+          "thread_eligible": 1632
+        },
+        "decay4": {
+          "anchor": 2172,
+          "chat": 387,
+          "next_two": 1605,
+          "paired": 404,
+          "reply": 522,
+          "reply_eligible": 576,
+          "reply_ever": 522,
+          "thread_eligible": 1632
+        },
+        "drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1728,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1248,
+          "thread_eligible": 1632,
+          "thread_ever": 1248
+        },
+        "last_mark": {
+          "anchor": 996,
+          "chat": 522,
+          "next_two": 1032,
+          "paired": 288,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 1632
+        },
+        "marked_drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "paired": 7,
+          "reply": 13,
+          "reply_eligible": 576,
+          "reply_ever": 13,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 3456,
+          "chat": 41,
+          "next_two": 1728,
+          "paired": 288,
+          "reply": 288,
+          "reply_eligible": 576,
+          "reply_ever": 513,
+          "thread": 525,
+          "thread_eligible": 1632,
+          "thread_ever": 1407
+        },
+        "respondents": {
+          "anchor": 570,
+          "chat": 342,
+          "next_two": 579,
+          "paired": 146,
+          "reply": 386,
+          "reply_eligible": 576,
+          "reply_ever": 486,
+          "thread": 403,
+          "thread_eligible": 1632,
+          "thread_ever": 1135
+        },
+        "shuffle": {
+          "anchor": 551,
+          "chat": 244,
+          "next_two": 491,
+          "paired": 95,
+          "reply": 233,
+          "reply_eligible": 576,
+          "reply_ever": 454,
+          "thread": 631,
+          "thread_eligible": 1632,
+          "thread_ever": 1298
+        }
+      }
+    },
+    "reverse": {
+      "parameters": [
+        4,
+        1,
+        true,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 100.0,
+          "reply_by_end": 33.33,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 99.57,
+          "busy_on_page": 1.22,
+          "next_two_retained": 86.37,
+          "reply_by_end": 49.48,
+          "reply_in_3": 49.48,
+          "reply_with_anchor": 49.48,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 62.85,
+          "busy_on_page": 22.4,
+          "next_two_retained": 46.44,
+          "reply_by_end": 90.62,
+          "reply_in_3": 90.62,
+          "reply_with_anchor": 70.14,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 50.0,
+          "reply_by_end": 33.33,
+          "reply_in_3": 33.33,
+          "reply_with_anchor": 33.33,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "last_mark": {
+          "anchor_slots_retained": 28.82,
+          "busy_on_page": 30.21,
+          "next_two_retained": 29.86,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 38.89,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": 1.45,
+          "busy_on_page": 1.97,
+          "next_two_retained": 1.59,
+          "reply_by_end": 2.26,
+          "reply_in_3": 2.26,
+          "reply_with_anchor": 1.22,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.37,
+          "next_two_retained": 50.0,
+          "reply_by_end": 89.06,
+          "reply_in_3": 58.33,
+          "reply_with_anchor": 58.33,
+          "thread_by_end": 86.21,
+          "thread_in_3": 29.23
+        },
+        "respondents": {
+          "anchor_slots_retained": 16.49,
+          "busy_on_page": 19.79,
+          "next_two_retained": 16.75,
+          "reply_by_end": 84.38,
+          "reply_in_3": 67.01,
+          "reply_with_anchor": 25.35,
+          "thread_by_end": 69.55,
+          "thread_in_3": 24.69
+        },
+        "shuffle": {
+          "anchor_slots_retained": 15.94,
+          "busy_on_page": 14.12,
+          "next_two_retained": 14.21,
+          "reply_by_end": 78.82,
+          "reply_in_3": 40.45,
+          "reply_with_anchor": 16.49,
+          "thread_by_end": 79.53,
+          "thread_in_3": 38.66
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 3456,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 192,
+          "thread_eligible": 1632
+        },
+        "decay16": {
+          "anchor": 3441,
+          "chat": 21,
+          "next_two": 2985,
+          "paired": 285,
+          "reply": 285,
+          "reply_eligible": 576,
+          "reply_ever": 285,
+          "thread_eligible": 1632
+        },
+        "decay4": {
+          "anchor": 2172,
+          "chat": 387,
+          "next_two": 1605,
+          "paired": 404,
+          "reply": 522,
+          "reply_eligible": 576,
+          "reply_ever": 522,
+          "thread_eligible": 1632
+        },
+        "drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 1728,
+          "paired": 192,
+          "reply": 192,
+          "reply_eligible": 576,
+          "reply_ever": 192,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "last_mark": {
+          "anchor": 996,
+          "chat": 522,
+          "next_two": 1032,
+          "paired": 288,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 1632
+        },
+        "marked_drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 1344,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "paired": 7,
+          "reply": 13,
+          "reply_eligible": 576,
+          "reply_ever": 13,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 3456,
+          "chat": 41,
+          "next_two": 1728,
+          "paired": 336,
+          "reply": 336,
+          "reply_eligible": 576,
+          "reply_ever": 513,
+          "thread": 477,
+          "thread_eligible": 1632,
+          "thread_ever": 1407
+        },
+        "respondents": {
+          "anchor": 570,
+          "chat": 342,
+          "next_two": 579,
+          "paired": 146,
+          "reply": 386,
+          "reply_eligible": 576,
+          "reply_ever": 486,
+          "thread": 403,
+          "thread_eligible": 1632,
+          "thread_ever": 1135
+        },
+        "shuffle": {
+          "anchor": 551,
+          "chat": 244,
+          "next_two": 491,
+          "paired": 95,
+          "reply": 233,
+          "reply_eligible": 576,
+          "reply_ever": 454,
+          "thread": 631,
+          "thread_eligible": 1632,
+          "thread_ever": 1298
+        }
+      }
+    },
+    "six_rows": {
+      "parameters": [
+        6,
+        1,
+        true,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 100.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 100.0,
+          "reply_by_end": 50.0,
+          "reply_in_3": 50.0,
+          "reply_with_anchor": 50.0,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 9.03,
+          "next_two_retained": 98.52,
+          "reply_by_end": 77.43,
+          "reply_in_3": 77.43,
+          "reply_with_anchor": 77.43,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 81.6,
+          "busy_on_page": 33.51,
+          "next_two_retained": 70.05,
+          "reply_by_end": 96.01,
+          "reply_in_3": 96.01,
+          "reply_with_anchor": 88.72,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 100.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 100.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 82.35,
+          "thread_in_3": 82.35
+        },
+        "last_mark": {
+          "anchor_slots_retained": 39.41,
+          "busy_on_page": 42.36,
+          "next_two_retained": 48.96,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 62.5,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.78,
+          "next_two_retained": 100.0,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": 3.85,
+          "busy_on_page": 4.28,
+          "next_two_retained": 3.82,
+          "reply_by_end": 3.82,
+          "reply_in_3": 3.82,
+          "reply_with_anchor": 2.43,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 2.55,
+          "next_two_retained": 100.0,
+          "reply_by_end": 94.1,
+          "reply_in_3": 66.67,
+          "reply_with_anchor": 66.67,
+          "thread_by_end": 90.32,
+          "thread_in_3": 42.46
+        },
+        "respondents": {
+          "anchor_slots_retained": 23.93,
+          "busy_on_page": 27.55,
+          "next_two_retained": 24.62,
+          "reply_by_end": 99.13,
+          "reply_in_3": 98.09,
+          "reply_with_anchor": 43.92,
+          "thread_by_end": 72.18,
+          "thread_in_3": 29.84
+        },
+        "shuffle": {
+          "anchor_slots_retained": 23.78,
+          "busy_on_page": 20.54,
+          "next_two_retained": 21.41,
+          "reply_by_end": 84.9,
+          "reply_in_3": 53.3,
+          "reply_with_anchor": 27.78,
+          "thread_by_end": 87.5,
+          "thread_in_3": 51.72
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 3456,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 3456,
+          "paired": 288,
+          "reply": 288,
+          "reply_eligible": 576,
+          "reply_ever": 288,
+          "thread_eligible": 1632
+        },
+        "decay16": {
+          "anchor": 3456,
+          "chat": 156,
+          "next_two": 3405,
+          "paired": 446,
+          "reply": 446,
+          "reply_eligible": 576,
+          "reply_ever": 446,
+          "thread_eligible": 1632
+        },
+        "decay4": {
+          "anchor": 2820,
+          "chat": 579,
+          "next_two": 2421,
+          "paired": 511,
+          "reply": 553,
+          "reply_eligible": 576,
+          "reply_ever": 553,
+          "thread_eligible": 1632
+        },
+        "drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 3456,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 3456,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1344,
+          "thread_eligible": 1632,
+          "thread_ever": 1344
+        },
+        "last_mark": {
+          "anchor": 1362,
+          "chat": 732,
+          "next_two": 1692,
+          "paired": 360,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 1632
+        },
+        "marked_drain": {
+          "anchor": 3456,
+          "chat": 48,
+          "next_two": 3456,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 133,
+          "chat": 74,
+          "next_two": 132,
+          "paired": 14,
+          "reply": 22,
+          "reply_eligible": 576,
+          "reply_ever": 22,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 3456,
+          "chat": 44,
+          "next_two": 3456,
+          "paired": 384,
+          "reply": 384,
+          "reply_eligible": 576,
+          "reply_ever": 542,
+          "thread": 693,
+          "thread_eligible": 1632,
+          "thread_ever": 1474
+        },
+        "respondents": {
+          "anchor": 827,
+          "chat": 476,
+          "next_two": 851,
+          "paired": 253,
+          "reply": 565,
+          "reply_eligible": 576,
+          "reply_ever": 571,
+          "thread": 487,
+          "thread_eligible": 1632,
+          "thread_ever": 1178
+        },
+        "shuffle": {
+          "anchor": 822,
+          "chat": 355,
+          "next_two": 740,
+          "paired": 160,
+          "reply": 307,
+          "reply_eligible": 576,
+          "reply_ever": 489,
+          "thread": 844,
+          "thread_eligible": 1632,
+          "thread_ever": 1428
+        }
+      }
+    },
+    "sparse": {
+      "parameters": [
+        4,
+        1,
+        false,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 24.71,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "breadth": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 31.31,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 26.47,
+          "thread_in_3": 26.47
+        },
+        "decay16": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 31.31,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 26.47,
+          "thread_in_3": 26.47
+        },
+        "decay4": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 31.31,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 26.47,
+          "thread_in_3": 26.47
+        },
+        "drain": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 24.71,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "freshest1": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 24.71,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "last_mark": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 31.31,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 26.47,
+          "thread_in_3": 26.47
+        },
+        "marked_drain": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 24.71,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "newest": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 1.97,
+          "next_two_retained": null,
+          "reply_by_end": 2.26,
+          "reply_in_3": 2.26,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 24.71,
+          "next_two_retained": null,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": null,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "respondents": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 19.79,
+          "next_two_retained": null,
+          "reply_by_end": 84.38,
+          "reply_in_3": 67.01,
+          "reply_with_anchor": null,
+          "thread_by_end": 69.55,
+          "thread_in_3": 24.69
+        },
+        "shuffle": {
+          "anchor_slots_retained": null,
+          "busy_on_page": 14.12,
+          "next_two_retained": null,
+          "reply_by_end": 78.82,
+          "reply_in_3": 40.45,
+          "reply_with_anchor": null,
+          "thread_by_end": 79.53,
+          "thread_in_3": 38.66
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 805,
+          "chat": 427,
+          "next_two": 836,
+          "paired": 249,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "breadth": {
+          "anchor": 1021,
+          "chat": 541,
+          "next_two": 1064,
+          "paired": 303,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 432,
+          "thread_eligible": 1632,
+          "thread_ever": 432
+        },
+        "decay16": {
+          "anchor": 1021,
+          "chat": 541,
+          "next_two": 1064,
+          "paired": 303,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 432,
+          "thread_eligible": 1632,
+          "thread_ever": 432
+        },
+        "decay4": {
+          "anchor": 1021,
+          "chat": 541,
+          "next_two": 1064,
+          "paired": 303,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 432,
+          "thread_eligible": 1632,
+          "thread_ever": 432
+        },
+        "drain": {
+          "anchor": 805,
+          "chat": 427,
+          "next_two": 836,
+          "paired": 249,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "freshest1": {
+          "anchor": 805,
+          "chat": 427,
+          "next_two": 836,
+          "paired": 249,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "last_mark": {
+          "anchor": 1021,
+          "chat": 541,
+          "next_two": 1064,
+          "paired": 303,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 432,
+          "thread_eligible": 1632,
+          "thread_ever": 432
+        },
+        "marked_drain": {
+          "anchor": 805,
+          "chat": 427,
+          "next_two": 836,
+          "paired": 249,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "newest": {
+          "anchor": 50,
+          "chat": 34,
+          "next_two": 55,
+          "paired": 7,
+          "reply": 13,
+          "reply_eligible": 576,
+          "reply_ever": 13,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 805,
+          "chat": 427,
+          "next_two": 836,
+          "paired": 249,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "respondents": {
+          "anchor": 570,
+          "chat": 342,
+          "next_two": 579,
+          "paired": 146,
+          "reply": 386,
+          "reply_eligible": 576,
+          "reply_ever": 486,
+          "thread": 403,
+          "thread_eligible": 1632,
+          "thread_ever": 1135
+        },
+        "shuffle": {
+          "anchor": 551,
+          "chat": 244,
+          "next_two": 491,
+          "paired": 95,
+          "reply": 233,
+          "reply_eligible": 576,
+          "reply_ever": 454,
+          "thread": 631,
+          "thread_eligible": 1632,
+          "thread_ever": 1298
+        }
+      }
+    },
+    "two_rows": {
+      "parameters": [
+        2,
+        1,
+        true,
+        false,
+        3
+      ],
+      "percentages": {
+        "alternate": {
+          "anchor_slots_retained": 50.98,
+          "busy_on_page": 2.2,
+          "next_two_retained": 2.2,
+          "reply_by_end": 76.74,
+          "reply_in_3": 25.0,
+          "reply_with_anchor": 25.0,
+          "thread_by_end": 81.74,
+          "thread_in_3": 23.16
+        },
+        "breadth": {
+          "anchor_slots_retained": 100.0,
+          "busy_on_page": 0.0,
+          "next_two_retained": 0.0,
+          "reply_by_end": 16.67,
+          "reply_in_3": 16.67,
+          "reply_with_anchor": 16.67,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay16": {
+          "anchor_slots_retained": 88.19,
+          "busy_on_page": 0.0,
+          "next_two_retained": 10.24,
+          "reply_by_end": 26.91,
+          "reply_in_3": 26.91,
+          "reply_with_anchor": 26.74,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "decay4": {
+          "anchor_slots_retained": 38.28,
+          "busy_on_page": 11.28,
+          "next_two_retained": 14.41,
+          "reply_by_end": 83.51,
+          "reply_in_3": 83.51,
+          "reply_with_anchor": 38.02,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "drain": {
+          "anchor_slots_retained": 50.98,
+          "busy_on_page": 2.2,
+          "next_two_retained": 2.2,
+          "reply_by_end": 76.74,
+          "reply_in_3": 25.0,
+          "reply_with_anchor": 25.0,
+          "thread_by_end": 81.74,
+          "thread_in_3": 23.16
+        },
+        "freshest1": {
+          "anchor_slots_retained": 51.39,
+          "busy_on_page": 2.78,
+          "next_two_retained": 2.78,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 67.65,
+          "thread_in_3": 67.65
+        },
+        "last_mark": {
+          "anchor_slots_retained": 15.89,
+          "busy_on_page": 16.49,
+          "next_two_retained": 16.15,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 29.86,
+          "thread_by_end": 0.0,
+          "thread_in_3": 0.0
+        },
+        "marked_drain": {
+          "anchor_slots_retained": 51.39,
+          "busy_on_page": 2.78,
+          "next_two_retained": 2.78,
+          "reply_by_end": 100.0,
+          "reply_in_3": 100.0,
+          "reply_with_anchor": 100.0,
+          "thread_by_end": 73.53,
+          "thread_in_3": 14.34
+        },
+        "newest": {
+          "anchor_slots_retained": 0.29,
+          "busy_on_page": 0.29,
+          "next_two_retained": 0.32,
+          "reply_by_end": 0.52,
+          "reply_in_3": 0.52,
+          "reply_with_anchor": 0.17,
+          "thread_by_end": 100.0,
+          "thread_in_3": 100.0
+        },
+        "oldest1": {
+          "anchor_slots_retained": 50.98,
+          "busy_on_page": 2.2,
+          "next_two_retained": 2.2,
+          "reply_by_end": 76.74,
+          "reply_in_3": 25.0,
+          "reply_with_anchor": 25.0,
+          "thread_by_end": 81.74,
+          "thread_in_3": 23.16
+        },
+        "respondents": {
+          "anchor_slots_retained": 8.68,
+          "busy_on_page": 11.57,
+          "next_two_retained": 9.06,
+          "reply_by_end": 62.85,
+          "reply_in_3": 42.19,
+          "reply_with_anchor": 9.03,
+          "thread_by_end": 41.18,
+          "thread_in_3": 8.64
+        },
+        "shuffle": {
+          "anchor_slots_retained": 7.87,
+          "busy_on_page": 7.41,
+          "next_two_retained": 6.71,
+          "reply_by_end": 60.07,
+          "reply_in_3": 23.78,
+          "reply_with_anchor": 6.08,
+          "thread_by_end": 62.32,
+          "thread_in_3": 21.75
+        }
+      },
+      "raw_counts": {
+        "alternate": {
+          "anchor": 1762,
+          "chat": 38,
+          "next_two": 76,
+          "paired": 144,
+          "reply": 144,
+          "reply_eligible": 576,
+          "reply_ever": 442,
+          "thread": 378,
+          "thread_eligible": 1632,
+          "thread_ever": 1334
+        },
+        "breadth": {
+          "anchor": 3456,
+          "chat": 0,
+          "next_two": 0,
+          "paired": 96,
+          "reply": 96,
+          "reply_eligible": 576,
+          "reply_ever": 96,
+          "thread_eligible": 1632
+        },
+        "decay16": {
+          "anchor": 3048,
+          "chat": 0,
+          "next_two": 354,
+          "paired": 154,
+          "reply": 155,
+          "reply_eligible": 576,
+          "reply_ever": 155,
+          "thread_eligible": 1632
+        },
+        "decay4": {
+          "anchor": 1323,
+          "chat": 195,
+          "next_two": 498,
+          "paired": 219,
+          "reply": 481,
+          "reply_eligible": 576,
+          "reply_ever": 481,
+          "thread_eligible": 1632
+        },
+        "drain": {
+          "anchor": 1762,
+          "chat": 38,
+          "next_two": 76,
+          "paired": 144,
+          "reply": 144,
+          "reply_eligible": 576,
+          "reply_ever": 442,
+          "thread": 378,
+          "thread_eligible": 1632,
+          "thread_ever": 1334
+        },
+        "freshest1": {
+          "anchor": 1776,
+          "chat": 48,
+          "next_two": 96,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 1104,
+          "thread_eligible": 1632,
+          "thread_ever": 1104
+        },
+        "last_mark": {
+          "anchor": 549,
+          "chat": 285,
+          "next_two": 558,
+          "paired": 172,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread_eligible": 1632
+        },
+        "marked_drain": {
+          "anchor": 1776,
+          "chat": 48,
+          "next_two": 96,
+          "paired": 576,
+          "reply": 576,
+          "reply_eligible": 576,
+          "reply_ever": 576,
+          "thread": 234,
+          "thread_eligible": 1632,
+          "thread_ever": 1200
+        },
+        "newest": {
+          "anchor": 10,
+          "chat": 5,
+          "next_two": 11,
+          "paired": 1,
+          "reply": 3,
+          "reply_eligible": 576,
+          "reply_ever": 3,
+          "thread": 1632,
+          "thread_eligible": 1632,
+          "thread_ever": 1632
+        },
+        "oldest1": {
+          "anchor": 1762,
+          "chat": 38,
+          "next_two": 76,
+          "paired": 144,
+          "reply": 144,
+          "reply_eligible": 576,
+          "reply_ever": 442,
+          "thread": 378,
+          "thread_eligible": 1632,
+          "thread_ever": 1334
+        },
+        "respondents": {
+          "anchor": 300,
+          "chat": 200,
+          "next_two": 313,
+          "paired": 52,
+          "reply": 243,
+          "reply_eligible": 576,
+          "reply_ever": 362,
+          "thread": 141,
+          "thread_eligible": 1632,
+          "thread_ever": 672
+        },
+        "shuffle": {
+          "anchor": 272,
+          "chat": 128,
+          "next_two": 232,
+          "paired": 35,
+          "reply": 137,
+          "reply_eligible": 576,
+          "reply_ever": 346,
+          "thread": 355,
+          "thread_eligible": 1632,
+          "thread_ever": 1017
+        }
+      }
+    }
+  },
+  "seeds": 48,
+  "service_bound_checks": 360,
+  "tie": {
+    "checked": 528,
+    "expected_distinct_8_choose_2_after_4": 5.46875
+  },
+  "visits_per_run": 36
+}

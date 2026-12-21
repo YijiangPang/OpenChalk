@@ -1,0 +1,22 @@
+[
+  {
+    "case": "proof",
+    "order": 1,
+    "count_shift": 5,
+    "selected": [
+      "T1",
+      "T3"
+    ],
+    "answer": "Continuity and a lower bound on (0,1) do not guarantee a minimum because a minimizing sequence can converge to an excluded endpoint, as for f(x)=x at 0 (T1, T3)."
+  },
+  {
+    "case": "debug",
+    "order": 5,
+    "count_shift": 5,
+    "selected": [
+      "T5",
+      "T3"
+    ],
+    "answer": "Only 2.4 timed compilation, whose 18 seconds explain the entire 18% increase, while both builds took 100 seconds for 1,000 steps (T5, T3)."
+  }
+]

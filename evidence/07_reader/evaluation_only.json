@@ -1,0 +1,16 @@
+{
+  "debug": {
+    "ids": [
+      "T3",
+      "T5"
+    ],
+    "rationale": "The timer boundaries differ. Compilation accounts for the 18-second gap while the measured steps are unchanged."
+  },
+  "proof": {
+    "ids": [
+      "T1",
+      "T6"
+    ],
+    "rationale": "The domain excludes its endpoints. The example meets the stated conditions yet never attains zero."
+  }
+}

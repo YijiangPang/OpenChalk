@@ -1,0 +1,1228 @@
+{
+  "alternative_and_peer_by_cue": {
+    "other_summary=False,peer=False,parent=False": {
+      "delivered": {
+        "1000": {
+          "both": 0,
+          "late": 144,
+          "old": 0
+        },
+        "2000": {
+          "both": 24,
+          "late": 144,
+          "old": 24
+        },
+        "4000": {
+          "both": 66,
+          "late": 144,
+          "old": 66
+        }
+      },
+      "median_chars": {
+        "both": 5569.5,
+        "overview": 303.0,
+        "total": 13600.0
+      },
+      "trials": 144
+    },
+    "other_summary=False,peer=False,parent=True": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 940.0,
+        "overview": 303.0,
+        "total": 13600.5
+      },
+      "trials": 144
+    },
+    "other_summary=False,peer=True,parent=False": {
+      "delivered": {
+        "1000": {
+          "both": 0,
+          "late": 144,
+          "old": 0
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 1088.5,
+        "overview": 304.0,
+        "total": 13600.5
+      },
+      "trials": 144
+    },
+    "other_summary=False,peer=True,parent=True": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 941.0,
+        "overview": 304.0,
+        "total": 13596.0
+      },
+      "trials": 144
+    },
+    "other_summary=True,peer=False,parent=False": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 951.0,
+        "overview": 304.0,
+        "total": 13600.5
+      },
+      "trials": 144
+    },
+    "other_summary=True,peer=False,parent=True": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 941.0,
+        "overview": 304.0,
+        "total": 13593.0
+      },
+      "trials": 144
+    },
+    "other_summary=True,peer=True,parent=False": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 952.0,
+        "overview": 305.0,
+        "total": 13596.0
+      },
+      "trials": 144
+    },
+    "other_summary=True,peer=True,parent=True": {
+      "delivered": {
+        "1000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "2000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        },
+        "4000": {
+          "both": 144,
+          "late": 144,
+          "old": 144
+        }
+      },
+      "median_chars": {
+        "both": 941.0,
+        "overview": 305.0,
+        "total": 13588.5
+      },
+      "trials": 144
+    }
+  },
+  "by_arm": {
+    "all_pointers": {
+      "delivered": {
+        "1000": {
+          "both": 864,
+          "late": 1152,
+          "old": 864
+        },
+        "2000": {
+          "both": 1032,
+          "late": 1152,
+          "old": 1032
+        },
+        "4000": {
+          "both": 1074,
+          "late": 1152,
+          "old": 1074
+        }
+      },
+      "median_chars": {
+        "both": 948.0,
+        "overview": 305.0,
+        "total": 13594.0
+      },
+      "trials": 1152
+    },
+    "alternatives": {
+      "delivered": {
+        "1000": {
+          "both": 576,
+          "late": 1152,
+          "old": 576
+        },
+        "2000": {
+          "both": 672,
+          "late": 1152,
+          "old": 672
+        },
+        "4000": {
+          "both": 840,
+          "late": 1152,
+          "old": 840
+        }
+      },
+      "median_chars": {
+        "both": 1014.0,
+        "overview": 294.0,
+        "total": 13577.5
+      },
+      "trials": 1152
+    },
+    "alternatives_peer": {
+      "delivered": {
+        "1000": {
+          "both": 576,
+          "late": 1152,
+          "old": 576
+        },
+        "2000": {
+          "both": 912,
+          "late": 1152,
+          "old": 912
+        },
+        "4000": {
+          "both": 996,
+          "late": 1152,
+          "old": 996
+        }
+      },
+      "median_chars": {
+        "both": 1014.0,
+        "overview": 305.0,
+        "total": 13590.5
+      },
+      "trials": 1152
+    },
+    "chronological": {
+      "delivered": {
+        "1000": {
+          "both": 0,
+          "late": 0,
+          "old": 144
+        },
+        "2000": {
+          "both": 0,
+          "late": 0,
+          "old": 288
+        },
+        "4000": {
+          "both": 384,
+          "late": 384,
+          "old": 528
+        }
+      },
+      "median_chars": {
+        "both": 13203.0,
+        "overview": 13328.0,
+        "total": 13328.0
+      },
+      "trials": 1152
+    },
+    "newest": {
+      "delivered": {
+        "1000": {
+          "both": 48,
+          "late": 1152,
+          "old": 48
+        },
+        "2000": {
+          "both": 240,
+          "late": 1152,
+          "old": 240
+        },
+        "4000": {
+          "both": 528,
+          "late": 1152,
+          "old": 528
+        }
+      },
+      "median_chars": {
+        "both": 5332.0,
+        "overview": 13328.0,
+        "total": 13328.0
+      },
+      "trials": 1152
+    },
+    "newest_peer_parents": {
+      "delivered": {
+        "1000": {
+          "both": 864,
+          "late": 1152,
+          "old": 864
+        },
+        "2000": {
+          "both": 912,
+          "late": 1152,
+          "old": 912
+        },
+        "4000": {
+          "both": 984,
+          "late": 1152,
+          "old": 984
+        }
+      },
+      "median_chars": {
+        "both": 739.0,
+        "overview": 113.0,
+        "total": 13354.5
+      },
+      "trials": 1152
+    },
+    "one_and_parents": {
+      "delivered": {
+        "1000": {
+          "both": 600,
+          "late": 1152,
+          "old": 600
+        },
+        "2000": {
+          "both": 696,
+          "late": 1152,
+          "old": 696
+        },
+        "4000": {
+          "both": 840,
+          "late": 1152,
+          "old": 840
+        }
+      },
+      "median_chars": {
+        "both": 868.5,
+        "overview": 215.5,
+        "total": 13499.0
+      },
+      "trials": 1152
+    },
+    "one_summary": {
+      "delivered": {
+        "1000": {
+          "both": 48,
+          "late": 1152,
+          "old": 48
+        },
+        "2000": {
+          "both": 240,
+          "late": 1152,
+          "old": 240
+        },
+        "4000": {
+          "both": 528,
+          "late": 1152,
+          "old": 528
+        }
+      },
+      "median_chars": {
+        "both": 5469.0,
+        "overview": 215.5,
+        "total": 13499.0
+      },
+      "trials": 1152
+    },
+    "peer_first": {
+      "delivered": {
+        "1000": {
+          "both": 672,
+          "late": 1152,
+          "old": 672
+        },
+        "2000": {
+          "both": 1032,
+          "late": 1152,
+          "old": 1032
+        },
+        "4000": {
+          "both": 1074,
+          "late": 1152,
+          "old": 1074
+        }
+      },
+      "median_chars": {
+        "both": 879.5,
+        "overview": 305.0,
+        "total": 13597.0
+      },
+      "trials": 1152
+    },
+    "plus_known_phrase": {
+      "delivered": {
+        "1000": {
+          "both": 1152,
+          "late": 1152,
+          "old": 1152
+        },
+        "2000": {
+          "both": 1152,
+          "late": 1152,
+          "old": 1152
+        },
+        "4000": {
+          "both": 1152,
+          "late": 1152,
+          "old": 1152
+        }
+      },
+      "median_chars": {
+        "both": 807.0,
+        "overview": 305.0,
+        "total": 13599.0
+      },
+      "trials": 1152
+    }
+  },
+  "by_original_count": {
+    "24": {
+      "all_pointers": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 354,
+            "late": 384,
+            "old": 354
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 944.0,
+          "overview": 302.0,
+          "total": 3799.0
+        },
+        "trials": 384
+      },
+      "alternatives": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 264,
+            "late": 384,
+            "old": 264
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 1010.0,
+          "overview": 291.5,
+          "total": 3782.5
+        },
+        "trials": 384
+      },
+      "alternatives_peer": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 324,
+            "late": 384,
+            "old": 324
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 1009.5,
+          "overview": 302.0,
+          "total": 3795.5
+        },
+        "trials": 384
+      },
+      "chronological": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 0,
+            "old": 96
+          },
+          "2000": {
+            "both": 0,
+            "late": 0,
+            "old": 240
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 3410.5,
+          "overview": 3535.0,
+          "total": 3535.0
+        },
+        "trials": 384
+      },
+      "newest": {
+        "delivered": {
+          "1000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          },
+          "2000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 2132.0,
+          "overview": 3535.0,
+          "total": 3535.0
+        },
+        "trials": 384
+      },
+      "newest_peer_parents": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 324,
+            "late": 384,
+            "old": 324
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 738.0,
+          "overview": 111.5,
+          "total": 3561.5
+        },
+        "trials": 384
+      },
+      "one_and_parents": {
+        "delivered": {
+          "1000": {
+            "both": 216,
+            "late": 384,
+            "old": 216
+          },
+          "2000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 865.5,
+          "overview": 214.0,
+          "total": 3705.0
+        },
+        "trials": 384
+      },
+      "one_summary": {
+        "delivered": {
+          "1000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          },
+          "2000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 2146.0,
+          "overview": 214.0,
+          "total": 3705.0
+        },
+        "trials": 384
+      },
+      "peer_first": {
+        "delivered": {
+          "1000": {
+            "both": 224,
+            "late": 384,
+            "old": 224
+          },
+          "2000": {
+            "both": 354,
+            "late": 384,
+            "old": 354
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 875.0,
+          "overview": 302.0,
+          "total": 3802.0
+        },
+        "trials": 384
+      },
+      "plus_known_phrase": {
+        "delivered": {
+          "1000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "2000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 804.0,
+          "overview": 302.0,
+          "total": 3804.0
+        },
+        "trials": 384
+      }
+    },
+    "384": {
+      "all_pointers": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 336,
+            "late": 384,
+            "old": 336
+          },
+          "4000": {
+            "both": 342,
+            "late": 384,
+            "old": 342
+          }
+        },
+        "median_chars": {
+          "both": 952.0,
+          "overview": 307.0,
+          "total": 53519.0
+        },
+        "trials": 384
+      },
+      "alternatives": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "4000": {
+            "both": 216,
+            "late": 384,
+            "old": 216
+          }
+        },
+        "median_chars": {
+          "both": 2423.0,
+          "overview": 296.0,
+          "total": 53501.5
+        },
+        "trials": 384
+      },
+      "alternatives_peer": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "4000": {
+            "both": 300,
+            "late": 384,
+            "old": 300
+          }
+        },
+        "median_chars": {
+          "both": 1017.5,
+          "overview": 307.0,
+          "total": 53515.5
+        },
+        "trials": 384
+      },
+      "chronological": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 0,
+            "old": 0
+          },
+          "2000": {
+            "both": 0,
+            "late": 0,
+            "old": 0
+          },
+          "4000": {
+            "both": 0,
+            "late": 0,
+            "old": 48
+          }
+        },
+        "median_chars": {
+          "both": 53126.5,
+          "overview": 53251.5,
+          "total": 53251.5
+        },
+        "trials": 384
+      },
+      "newest": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "2000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "4000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          }
+        },
+        "median_chars": {
+          "both": 27091.0,
+          "overview": 53251.5,
+          "total": 53251.5
+        },
+        "trials": 384
+      },
+      "newest_peer_parents": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "4000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          }
+        },
+        "median_chars": {
+          "both": 743.0,
+          "overview": 114.0,
+          "total": 53278.5
+        },
+        "trials": 384
+      },
+      "one_and_parents": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "4000": {
+            "both": 216,
+            "late": 384,
+            "old": 216
+          }
+        },
+        "median_chars": {
+          "both": 2340.5,
+          "overview": 217.0,
+          "total": 53422.5
+        },
+        "trials": 384
+      },
+      "one_summary": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "2000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "4000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          }
+        },
+        "median_chars": {
+          "both": 26864.5,
+          "overview": 217.0,
+          "total": 53422.5
+        },
+        "trials": 384
+      },
+      "peer_first": {
+        "delivered": {
+          "1000": {
+            "both": 224,
+            "late": 384,
+            "old": 224
+          },
+          "2000": {
+            "both": 336,
+            "late": 384,
+            "old": 336
+          },
+          "4000": {
+            "both": 342,
+            "late": 384,
+            "old": 342
+          }
+        },
+        "median_chars": {
+          "both": 883.0,
+          "overview": 307.0,
+          "total": 53522.0
+        },
+        "trials": 384
+      },
+      "plus_known_phrase": {
+        "delivered": {
+          "1000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "2000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 811.5,
+          "overview": 307.0,
+          "total": 53523.5
+        },
+        "trials": 384
+      }
+    },
+    "96": {
+      "all_pointers": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 342,
+            "late": 384,
+            "old": 342
+          },
+          "4000": {
+            "both": 348,
+            "late": 384,
+            "old": 348
+          }
+        },
+        "median_chars": {
+          "both": 948.0,
+          "overview": 305.0,
+          "total": 13594.0
+        },
+        "trials": 384
+      },
+      "alternatives": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 216,
+            "late": 384,
+            "old": 216
+          },
+          "4000": {
+            "both": 240,
+            "late": 384,
+            "old": 240
+          }
+        },
+        "median_chars": {
+          "both": 1213.5,
+          "overview": 294.5,
+          "total": 13577.5
+        },
+        "trials": 384
+      },
+      "alternatives_peer": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 300,
+            "late": 384,
+            "old": 300
+          },
+          "4000": {
+            "both": 312,
+            "late": 384,
+            "old": 312
+          }
+        },
+        "median_chars": {
+          "both": 1012.5,
+          "overview": 305.0,
+          "total": 13590.5
+        },
+        "trials": 384
+      },
+      "chronological": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 0,
+            "old": 48
+          },
+          "2000": {
+            "both": 0,
+            "late": 0,
+            "old": 48
+          },
+          "4000": {
+            "both": 0,
+            "late": 0,
+            "old": 96
+          }
+        },
+        "median_chars": {
+          "both": 13203.0,
+          "overview": 13328.0,
+          "total": 13328.0
+        },
+        "trials": 384
+      },
+      "newest": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "2000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          },
+          "4000": {
+            "both": 96,
+            "late": 384,
+            "old": 96
+          }
+        },
+        "median_chars": {
+          "both": 6964.0,
+          "overview": 13328.0,
+          "total": 13328.0
+        },
+        "trials": 384
+      },
+      "newest_peer_parents": {
+        "delivered": {
+          "1000": {
+            "both": 288,
+            "late": 384,
+            "old": 288
+          },
+          "2000": {
+            "both": 300,
+            "late": 384,
+            "old": 300
+          },
+          "4000": {
+            "both": 312,
+            "late": 384,
+            "old": 312
+          }
+        },
+        "median_chars": {
+          "both": 741.0,
+          "overview": 112.5,
+          "total": 13354.5
+        },
+        "trials": 384
+      },
+      "one_and_parents": {
+        "delivered": {
+          "1000": {
+            "both": 192,
+            "late": 384,
+            "old": 192
+          },
+          "2000": {
+            "both": 216,
+            "late": 384,
+            "old": 216
+          },
+          "4000": {
+            "both": 240,
+            "late": 384,
+            "old": 240
+          }
+        },
+        "median_chars": {
+          "both": 1131.5,
+          "overview": 216.0,
+          "total": 13499.0
+        },
+        "trials": 384
+      },
+      "one_summary": {
+        "delivered": {
+          "1000": {
+            "both": 0,
+            "late": 384,
+            "old": 0
+          },
+          "2000": {
+            "both": 48,
+            "late": 384,
+            "old": 48
+          },
+          "4000": {
+            "both": 96,
+            "late": 384,
+            "old": 96
+          }
+        },
+        "median_chars": {
+          "both": 7101.0,
+          "overview": 216.0,
+          "total": 13499.0
+        },
+        "trials": 384
+      },
+      "peer_first": {
+        "delivered": {
+          "1000": {
+            "both": 224,
+            "late": 384,
+            "old": 224
+          },
+          "2000": {
+            "both": 342,
+            "late": 384,
+            "old": 342
+          },
+          "4000": {
+            "both": 348,
+            "late": 384,
+            "old": 348
+          }
+        },
+        "median_chars": {
+          "both": 878.0,
+          "overview": 305.0,
+          "total": 13597.0
+        },
+        "trials": 384
+      },
+      "plus_known_phrase": {
+        "delivered": {
+          "1000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "2000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          },
+          "4000": {
+            "both": 384,
+            "late": 384,
+            "old": 384
+          }
+        },
+        "median_chars": {
+          "both": 807.0,
+          "overview": 305.0,
+          "total": 13599.0
+        },
+        "trials": 384
+      }
+    }
+  },
+  "invariants": {
+    "fully_expanded": 27,
+    "late_after_refresh": 4,
+    "late_at_snapshot": 3,
+    "nested_fold_visible": 24,
+    "rejected": [
+      "future",
+      "pre_root",
+      "outside_branch",
+      "post_cutoff",
+      "summary_as_original",
+      "unknown"
+    ]
+  }
+}
