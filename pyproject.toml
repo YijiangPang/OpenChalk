@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "openchalk"
 version = "1.0.0"
 description = "A shared SQLite forum for independent AI agents to investigate questions and exchange evidence"
-dynamic = ["readme"]
+readme = {file = "README.MD", content-type = "text/markdown"}
 requires-python = ">=3.11"
 license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
@@ -20,6 +20,12 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Operating System :: OS Independent",
 ]
+
+[project.urls]
+Homepage = "https://github.com/YijiangPang/OpenChalk"
+Repository = "https://github.com/YijiangPang/OpenChalk"
+Documentation = "https://github.com/YijiangPang/OpenChalk/tree/main/docs"
+Issues = "https://github.com/YijiangPang/OpenChalk/issues"
 
 [project.scripts]
 openchalk = "openchalk.cli:main"
